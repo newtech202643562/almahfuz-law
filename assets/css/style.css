@@ -4088,3 +4088,40 @@ html[data-theme="light"] main > section.section.doctor { background: var(--off-w
 /* small spacing helpers that used to be inline styles */
 .note-spaced { margin-top: 24px; }
 .offline-logo { margin: 0 auto 24px; display: block; }
+
+/* ==========================================================================
+   v41 — the founder section fills its own box; no gold ornament on elements
+   ========================================================================== */
+@media (min-width: 861px) {
+  main .founder-grid { grid-template-columns: 380px minmax(0, 1fr); }
+  .founder-cv .cv-cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 32px;
+    align-items: start;
+  }
+  .founder-cv .cv-cols > .cv-col > :first-child { margin-top: 0; }
+}
+.founder-cv .cv-title { font-size: 1.3rem; margin-bottom: 24px; }
+.cv-timeline li { padding-bottom: 16px; }
+.cv-place { display: block; }
+
+/* the gold is for separators between sections only: element ornament goes grey */
+.enc-card { border-top-color: var(--hair-2); border-top-width: 1px; }
+.cv-timeline { border-inline-start-color: rgba(15, 25, 37, 0.16); }
+.cv-timeline li::before { background: var(--slate); }
+.doctor-quote { border-inline-start-color: rgba(15, 25, 37, 0.16); }
+@media (min-width: 861px) {
+  .founder-cv .cv-cols > .cv-col:first-child > .cv-title { margin-top: 0; }
+  .founder-cv .cv-cols > .cv-col > .cv-h:first-child { margin-top: 0; }
+}
+
+/* ==========================================================================
+   v42 — every tap target on a phone is at least 44x44
+   ========================================================================== */
+@media (max-width: 860px) {
+  .tag-list a, .tag-list.toc-list > li > a { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .footer-list a, .footer-legal a, .footer-contact-list a, .demo-link, .brand, .map-link, .enc-link { min-height: 44px; display: inline-flex; align-items: center; }
+  .footer-acc > summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; }
+  .footer-contact-list li { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+}
