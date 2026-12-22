@@ -3782,9 +3782,15 @@ html[data-theme="dark"] .doctor-photo::before {
   filter: drop-shadow(0 10px 16px rgba(15, 25, 37, 0.10));
 }
 
-/* 3. the hero fold: the same total height, carried lower — the CTA clears the FAB */
+/* 3. the hero fold: content centred in the fold, and the CTA clear of the FAB */
 @media (min-width: 861px) {
+  .hero-home {
+    display: flex;
+    align-items: center;
+    min-height: calc(100svh - 138px);
+  }
+  .hero-home > .container { width: 100%; }
   .hero-home .hero-content {
-    padding-block: clamp(56px, 7.2vw, 104px) clamp(152px, 17vw, 252px);
+    padding-block: clamp(56px, 6vw, 84px) calc(clamp(56px, 6vw, 84px) + 6px);
   }
 }
