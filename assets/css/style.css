@@ -3152,3 +3152,10 @@ html[data-theme="dark"] main > section.founder-band { background: var(--surface)
   -webkit-mask-image: linear-gradient(180deg, black 0%, black 97%, rgba(15, 25, 37, 0) 100%) !important;
   mask-image: linear-gradient(180deg, black 0%, black 97%, rgba(15, 25, 37, 0) 100%) !important;
 }
+
+/* light: the clients band and the CTA band now sit next to each other,
+   so each takes its own ground */
+html[data-theme="light"] main > section.section-navy { background: var(--navy); background-image: none; }
+html[data-theme="light"] main > section.cta-band { background: var(--surface); }
+
+html[data-theme="light"] main > section.quote-block { background: var(--surface); }
