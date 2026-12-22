@@ -3153,9 +3153,68 @@ html[data-theme="dark"] main > section.founder-band { background: var(--surface)
   mask-image: linear-gradient(180deg, black 0%, black 97%, rgba(15, 25, 37, 0) 100%) !important;
 }
 
-/* light: the clients band and the CTA band now sit next to each other,
-   so each takes its own ground */
-html[data-theme="light"] main > section.section-navy { background: var(--navy); background-image: none; }
-html[data-theme="light"] main > section.cta-band { background: var(--surface); }
+/* ==========================================================================
+   v24 — two grounds only, and no two neighbours share a family.
+   light family: #FFFFFF / #F4F5F7   ·   dark family: #0F1925 / #132237
+   ========================================================================== */
+html[data-theme="light"] main > section.section-navy,
+html[data-theme="light"] main > section.quote-block,
+html[data-theme="light"] main > section.cta-band {
+  background: var(--navy);
+  background-image: none;
+}
 
-html[data-theme="light"] main > section.quote-block { background: var(--surface); }
+main > section.section-surface {
+  background: var(--surface);
+  background-image: none;
+  color: rgba(255, 255, 255, 0.84);
+  border-block: 1px solid rgba(194, 161, 94, 0.15);
+}
+main > section.section-surface h2,
+main > section.section-surface h3 { color: var(--white); }
+main > section.section-surface p,
+main > section.section-surface .section-lead,
+main > section.section-surface .pillar p,
+main > section.section-surface .muted-note { color: rgba(255, 255, 255, 0.8); }
+main > section.section-surface .eyebrow { color: var(--gold-soft); }
+main > section.section-surface .eyebrow::before { background: var(--gold-soft); }
+main > section.section-surface .pillar { border-inline-start-color: var(--gold); }
+html[data-theme="dark"] main > section.section-surface { background: var(--navy); }
+
+/* the clients band now sits on the light side */
+html[data-theme="light"] main > section.clients-strip {
+  background: var(--off-white);
+  background-image: none;
+  color: var(--ink);
+}
+html[data-theme="light"] main > section.clients-strip .client-list li { color: var(--slate); }
+html[data-theme="light"] main > section.clients-strip .client-list li::before { border-color: var(--gold); }
+
+/* a hairline between two groups that now share one section */
+.group-rule {
+  height: 1px;
+  border: 0;
+  margin: clamp(48px, 6vw, 76px) 0 clamp(34px, 4vw, 52px);
+  background: var(--line);
+}
+main > section.section-surface .group-rule { background: rgba(194, 161, 94, 0.28); }
+
+/* v24b — text that sits on a dark band keeps the dark-band inks */
+main > section.section-navy .split-text > p,
+main > section.section-navy .prose p,
+main > section.section-navy .pillar p,
+main > section.section-navy .muted-note,
+main > section.section-navy .card p,
+main > section.section-navy .split-text li,
+main > section.section-navy .about-partners { color: rgba(255, 255, 255, 0.8); }
+main > section.section-navy .text-link:not(.light) {
+  color: var(--white);
+  border-bottom-color: rgba(194, 161, 94, 0.55);
+}
+main > section.section-navy .text-link:not(.light):hover {
+  color: var(--gold-soft);
+  border-bottom-color: var(--gold-soft);
+}
+main > section.section-navy .split-media img { box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.6); }
+main > section.section-navy .tag-list li,
+main > section.section-navy .tag-list a { color: rgba(255, 255, 255, 0.86); border-color: rgba(194, 161, 94, 0.45); }
