@@ -3520,3 +3520,15 @@ main > section.quote-block .quote-inner .eyebrow,
 html[data-theme="dark"] main > section.quote-block .eyebrow,
 html[data-theme="light"] main > section.quote-block .eyebrow { color: var(--gold-soft); }
 main > section.quote-block .eyebrow::before { background: var(--gold-soft); }
+
+/* the hero photo reads as a photo, the type stays on top of it */
+.hero.hero-home .hero-bg, .hero-home > .hero-bg { opacity: 0.55; }
+.hero::after { background: linear-gradient(to top, rgba(15, 25, 37, 0.9) 5%, rgba(15, 25, 37, 0.72) 46%, rgba(15, 25, 37, 0.46) 100%); }
+@media (max-width: 860px) {
+  .hero.hero-home .hero-bg, .hero-home > .hero-bg { opacity: 0.6; }
+  .hero::after { background: linear-gradient(to top, rgba(15, 25, 37, 0.92) 7%, rgba(15, 25, 37, 0.76) 52%, rgba(15, 25, 37, 0.52) 100%); }
+  /* one-line demo notice on a phone */
+  .demo-bar { padding-block: 6px; gap: 8px; font-size: 11px; }
+  .demo-bar .demo-text { display: none; }
+  .demo-link { white-space: nowrap; }
+}
