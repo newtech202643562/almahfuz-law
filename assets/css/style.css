@@ -3998,3 +3998,36 @@ img { background-color: transparent; }
   .assistant-fab { display: none; width: 56px; height: 56px; padding: 0; gap: 0; border-radius: 999px; }
   .assistant-fab .fab-label { display: none !important; }
 }
+
+/* ==========================================================================
+   v39b — the last few strays: bands back to 64/64, no gutter over 32
+   ========================================================================== */
+/* every band, including the quote, navy and CTA bands: 64 / 64 on desktop, 48 / 48 on phones */
+main > section.section,
+main > section.quote-block,
+main > section.cta-band,
+main > section.section-navy,
+main > section.founder-band,
+main > section.doctor { padding-block: 64px; }
+main > .cta-band { padding-block: 64px; }
+.page-services .hero + .section { padding-top: 64px; }
+@media (max-width: 860px) {
+  main > section.section,
+  main > section.quote-block,
+  main > section.cta-band,
+  main > section.section-navy,
+  main > section.founder-band,
+  main > section.doctor,
+  main > .cta-band { padding-block: 48px; }
+  .page-services .hero + .section { padding-top: 48px; }
+}
+
+/* two-column section heads: the gutter is a grid gutter, so 32 / 24 / 16 */
+.section-head { column-gap: 32px; row-gap: 8px; }
+.contact-grid { gap: 32px; }
+.client-list { gap: 16px 32px; }
+@media (max-width: 860px) {
+  .section-head { row-gap: 8px; }
+  .contact-grid { gap: 24px; }
+  .client-list { gap: 16px; }
+}
