@@ -245,7 +245,7 @@
       window.location.reload();
     });
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/sw.js").then(function (reg) {
+      navigator.serviceWorker.register("/almahfuz-law/sw.js").then(function (reg) {
         reg.update();
         setInterval(function () { reg.update(); }, 30 * 60 * 1000);
         document.addEventListener("visibilitychange", function () {
