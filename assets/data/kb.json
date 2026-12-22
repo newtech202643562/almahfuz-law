@@ -1,0 +1,795 @@
+{
+  "disclaimer": {
+    "ar": "هذه معلومات عامة مبنية على الأنظمة السعودية، وليست استشارة قانونية ولا رأيًا في حالتك. لكل حالة ظروفها ومستنداتها.",
+    "en": "This is general information based on Saudi regulations. It is not legal advice or an opinion on your situation."
+  },
+  "consult": {
+    "ar": {
+      "title": "تحدث مع مستشارنا القانوني في استشارة مدفوعة",
+      "body": "التقييم العام مجاني. للحصول على رأي قانوني في حالتك، ومراجعة مستنداتك، وخطة عمل مكتوبة، احجز استشارة مدفوعة مع أحد مستشاري المكتب.",
+      "wa": "أرسل ملخص المحادثة على واتساب",
+      "call": "اتصل بالمكتب",
+      "email": "أرسل الملخص بالبريد",
+      "summary_label": "ملخص المحادثة"
+    },
+    "en": {
+      "title": "Speak with our legal consultant in a paid consultation",
+      "body": "The general assessment is free. For a legal opinion on your case, a review of your documents, and a written plan, book a paid consultation with one of the office's consultants.",
+      "wa": "Send the summary on WhatsApp",
+      "call": "Call the office",
+      "email": "Send the summary by email",
+      "summary_label": "Conversation summary"
+    }
+  },
+  "ui": {
+    "ar": {
+      "fab": "المساعد القانوني",
+      "title": "المساعد القانوني",
+      "subtitle": "معلومات عامة من الأنظمة السعودية",
+      "greeting": "أهلًا بك في مكتب آل محفوظ. أنا مساعد يعرض معلومات عامة من الأنظمة السعودية. اختر نوع الموضوع للبدء.",
+      "choose": "اختر نوع الموضوع:",
+      "restart": "ابدأ من جديد",
+      "consult_btn": "أريد رأيًا في حالتي",
+      "again": "سؤال آخر",
+      "free": "التقييم الأول مجاني",
+      "source": "المصدر الرسمي",
+      "steps": "خطوات عملية",
+      "points": "النقاط الأساسية",
+      "note": "المعلومات عامة وليست استشارة قانونية.",
+      "law": "النظام",
+      "close": "إغلاق"
+    },
+    "en": {
+      "fab": "Legal assistant",
+      "title": "Legal assistant",
+      "subtitle": "General information from Saudi regulations",
+      "greeting": "Welcome to Al Mahfuz. I provide general information from Saudi regulations. Choose a topic to begin.",
+      "choose": "Choose a topic:",
+      "restart": "Start over",
+      "consult_btn": "I want an opinion on my case",
+      "again": "Another question",
+      "free": "First assessment is free",
+      "source": "Official source",
+      "steps": "Practical steps",
+      "points": "Key points",
+      "note": "General information, not legal advice.",
+      "law": "Law",
+      "close": "Close"
+    }
+  },
+  "topics": [
+    {
+      "id": "labor",
+      "ar": "قضايا العمل",
+      "en": "Labor cases",
+      "q": {
+        "ar": [
+          {"t": "هل أنت عامل أم صاحب عمل؟", "o": ["عامل", "صاحب عمل"]},
+          {"t": "ما نوع المسألة؟", "o": ["فصل أو إنهاء عقد", "مستحقات ومكافأة نهاية الخدمة", "مخالفة أو تحقيق", "عقد عمل جديد"]}
+        ],
+        "en": [
+          {"t": "Are you an employee or an employer?", "o": ["Employee", "Employer"]},
+          {"t": "What is the issue?", "o": ["Dismissal or contract termination", "Dues and end-of-service benefit", "Violation or investigation", "A new employment contract"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "علاقة العمل في المملكة يحكمها نظام العمل ولوائحه. الحقوق الأساسية تنشأ من العقد ومن النظام معًا، والنظام يحدد الحالات التي يجوز فيها إنهاء العقد وتعويضاته.",
+          "points": [
+            "العقد المكتوب مهم، لكن الحقوق النظامية لا تسقط لأن العقد غير مكتوب.",
+            "مكافأة نهاية الخدمة تُحسب على أساس الأجر الأخير ومدة الخدمة وفق جدول النظام.",
+            "الإنهاء غير المشروع قد يترتب عليه تعويض، ويختلف عن الاستقالة والمخالفة التأديبية.",
+            "معظم النزاعات تمر أولًا على التسوية الودية ثم اللجان العمالية."
+          ],
+          "steps": [
+            "اجمع العقد، وآخر مسيّر راتب، وأي إنذار أو قرار إنهاء.",
+            "احسب مدة الخدمة والأجر الأخير بدقة.",
+            "قدّم شكوى عبر منصة «العمل» أو توجه للتسوية الودية قبل التقاضي.",
+            "لا توقّع مخالصة نهائية قبل مراجعة مستحقاتك."
+          ],
+          "law": {"ar": "نظام العمل", "en": "Saudi Labor Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Employment in the Kingdom is governed by the Labor Law and its regulations. Core rights arise from both the contract and the law, and the law sets out when a contract may be terminated and what compensation applies.",
+          "points": [
+            "A written contract matters, but statutory rights are not lost because a contract was not written.",
+            "The end-of-service benefit is calculated on the last wage and the period of service under the law's schedule.",
+            "Unlawful termination can give rise to compensation, and is different from resignation or a disciplinary measure.",
+            "Most disputes pass through amicable settlement first, then the labor committees."
+          ],
+          "steps": [
+            "Collect the contract, the latest payslip, and any warning or termination decision.",
+            "Calculate the period of service and the last wage precisely.",
+            "File a complaint through the Ministry of Human Resources platform, or go to amicable settlement before litigation.",
+            "Do not sign a final settlement before reviewing what you are owed."
+          ],
+          "law": {"ar": "نظام العمل", "en": "Saudi Labor Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "commercial",
+      "ar": "تجاري",
+      "en": "Commercial",
+      "q": {
+        "ar": [
+          {"t": "هل أنت شركة أم فرد؟", "o": ["شركة", "فرد"]},
+          {"t": "ما نوع المسألة؟", "o": ["عقد أو اتفاقية", "نزاع مع شريك أو عميل", "تأسيس أو تعديل شركة", "علامة تجارية"]}
+        ],
+        "en": [
+          {"t": "Are you a company or an individual?", "o": ["Company", "Individual"]},
+          {"t": "What is the issue?", "o": ["A contract", "A dispute with a partner or client", "Company formation or amendment", "A trademark"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "المعاملات التجارية في المملكة تحكمها الأنظمة التجارية ونظام الشركات ونظام المعاملات المدنية فيما لا يرد فيه نص خاص، والعقد هو الأساس في تحديد الحقوق.",
+          "points": [
+            "صياغة العقد وبنوده أهم من أي شيء آخر في النزاع التجاري.",
+            "الشركات لها شخصية اعتبارية مستقلة، ومسؤولية الشريك تتحدد بنوع الشركة.",
+            "العلامات التجارية تُحمى بالتسجيل لدى الهيئة السعودية للملكية الفكرية.",
+            "المنازعات التجارية لها مسار قضائي متخصص وقد تخضع لشرط تحكيم."
+          ],
+          "steps": [
+            "راجع العقد بحثًا عن بند التحكيم أو الاختصاص أو الإخطار.",
+            "وثّق المراسلات والفواتير وسجل التنفيذ.",
+            "أرسل إخطارًا رسميًا قبل اللجوء للقضاء.",
+            "تحقق من وضع السجل التجاري والتراخيص قبل أي تعاقد جديد."
+          ],
+          "law": {"ar": "نظام الشركات ونظام المعاملات المدنية", "en": "Companies Law and Civil Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Commercial dealings in the Kingdom are governed by the commercial regulations, the Companies Law, and the Civil Transactions Law where no specific provision applies. The contract is the primary source of rights.",
+          "points": [
+            "Contract drafting and its clauses matter more than anything else in a commercial dispute.",
+            "Companies have separate legal personality, and a partner's liability depends on the company type.",
+            "Trademarks are protected by registration with the Saudi Authority for Intellectual Property.",
+            "Commercial disputes have a specialised court track and may be subject to an arbitration clause."
+          ],
+          "steps": [
+            "Review the contract for arbitration, jurisdiction, and notice clauses.",
+            "Document correspondence, invoices, and performance records.",
+            "Send a formal notice before going to court.",
+            "Verify commercial registration and licences before any new engagement."
+          ],
+          "law": {"ar": "نظام الشركات ونظام المعاملات المدنية", "en": "Companies Law and Civil Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "banking",
+      "ar": "مالي ومصرفي",
+      "en": "Banking and finance",
+      "q": {
+        "ar": [
+          {"t": "هل المسألة مع بنك أم مع جهة تمويل؟", "o": ["بنك", "جهة تمويل أو صندوق", "أخرى"]},
+          {"t": "ما نوع المسألة؟", "o": ["رسوم أو أرباح", "تعثر أو إعادة هيكلة", "ضمان أو كفالة", "منتج تمويلي"]}
+        ],
+        "en": [
+          {"t": "Is the matter with a bank or a financier?", "o": ["Bank", "Financing company or fund", "Other"]},
+          {"t": "What is the issue?", "o": ["Fees or profit", "Default or restructuring", "Guarantee", "A financing product"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "العلاقة المالية والمصرفية تحكمها عقود التمويل وأنظمة مؤسسة النقد (البنك المركزي السعودي)، ولجنة الفصل في المنازعات المصرفية تنظر كثيرًا من هذه الخلافات.",
+          "points": [
+            "الرسوم والأرباح يجب أن تكون معلنة ومتفقًا عليها في العقد.",
+            "الكفالة والضمان لهما أثر كبير على مسؤوليتك الشخصية.",
+            "التعثر لا يعني سقوط الحق في الاعتراض أو إعادة الهيكلة.",
+            "الشكاوى المصرفية تُقدّم أولًا للبنك ثم للبنك المركزي قبل التقاضي في كثير من الحالات."
+          ],
+          "steps": [
+            "اطلب نسخة كاملة من عقد التمويل وجدول السداد.",
+            "اطلب كشفًا حسابيًا مفصلًا بالرسوم والأرباح.",
+            "قدّم شكوى رسمية للبنك واحتفظ برقم الشكوى.",
+            "راجع أي كفالة وقعتها قبل التفاوض على التسوية."
+          ],
+          "law": {"ar": "الأنظمة المصرفية وعقود التمويل", "en": "Banking regulations and financing contracts", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Banking and finance relationships are governed by the financing contracts and by Saudi Central Bank regulations, and the banking disputes committee hears many of these disagreements.",
+          "points": [
+            "Fees and profit must be disclosed and agreed in the contract.",
+            "Guarantees and sponsorships have a major effect on your personal liability.",
+            "Default does not remove your right to object or to restructure.",
+            "Banking complaints usually go to the bank first, then the Central Bank, before litigation."
+          ],
+          "steps": [
+            "Request the full financing contract and the repayment schedule.",
+            "Request a detailed statement of fees and profit.",
+            "File a formal complaint with the bank and keep the reference number.",
+            "Review any guarantee you signed before negotiating a settlement."
+          ],
+          "law": {"ar": "الأنظمة المصرفية وعقود التمويل", "en": "Banking regulations and financing contracts", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "administrative",
+      "ar": "إداري",
+      "en": "Administrative",
+      "q": {
+        "ar": [
+          {"t": "هل المسألة ضد جهة حكومية؟", "o": ["نعم", "لا، جهة خاصة"]},
+          {"t": "ما نوع المسألة؟", "o": ["قرار إداري", "عقد حكومي أو مناقصة", "تعويض", "ترخيص"]}
+        ],
+        "en": [
+          {"t": "Is the matter against a government entity?", "o": ["Yes", "No, a private entity"]},
+          {"t": "What is the issue?", "o": ["An administrative decision", "A government contract or tender", "Compensation", "A licence"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "القرارات الإدارية تُطعن أمام ديوان المظالم، ولكل قرار مواعيد وضوابط. الأصل أن القرار الإداري يُنفّذ إلا إذا أوقفه القضاء.",
+          "points": [
+            "مواعيد الطعن قصيرة نسبيًا، وتأخيرها قد يسقط الحق في الاعتراض.",
+            "الطعن يحتاج بيان العيب: مخالفة النظام، أو إساءة استعمال السلطة، أو عدم الاختصاص.",
+            "التظلم الإداري قد يكون خطوة قبل الطعن القضائي.",
+            "العقود الإدارية والمناقصات لها قواعد خاصة في الترسية والتعديل."
+          ],
+          "steps": [
+            "احصل على نسخة موقعة ومؤرخة من القرار.",
+            "سجّل تاريخ إبلاغك بالقرار بدقة.",
+            "قدّم تظلمًا للجهة نفسها إن كان له أثر.",
+            "راجع مواعيد الطعن قبل أي خطوة أخرى."
+          ],
+          "law": {"ar": "نظام المرافعات أمام ديوان المظالم", "en": "Board of Grievances procedure", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Administrative decisions are challenged before the Board of Grievances, with specific deadlines and grounds. A decision is enforceable unless the court suspends it.",
+          "points": [
+            "Challenge deadlines are relatively short, and missing them can forfeit the right.",
+            "A challenge needs a stated defect: breach of regulation, abuse of authority, or lack of jurisdiction.",
+            "An administrative grievance may come before a court challenge.",
+            "Government contracts and tenders have special rules on award and amendment."
+          ],
+          "steps": [
+            "Obtain a signed and dated copy of the decision.",
+            "Record precisely when you were notified of it.",
+            "File a grievance with the entity itself where that has effect.",
+            "Check the challenge deadline before anything else."
+          ],
+          "law": {"ar": "نظام المرافعات أمام ديوان المظالم", "en": "Board of Grievances procedure", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "civil",
+      "ar": "مدني",
+      "en": "Civil",
+      "q": {
+        "ar": [
+          {"t": "ما موضوع النزاع؟", "o": ["عقار", "دين أو مبلغ مالي", "عقد", "تركة أو إرث"]},
+          {"t": "هل هناك عقد مكتوب؟", "o": ["نعم", "لا", "جزئيًا"]}
+        ],
+        "en": [
+          {"t": "What is the dispute about?", "o": ["Property", "A debt or sum of money", "A contract", "An estate"]},
+          {"t": "Is there a written contract?", "o": ["Yes", "No", "Partly"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "المعاملات المدنية يحكمها الآن نظام المعاملات المدنية، إلى جانب الأنظمة الخاصة بالعقار والتركات. الإثبات هو مفتاح الدعوى المدنية.",
+          "points": [
+            "الاتفاق يُثبت بالكتابة أو بالقرائن والشهود بحسب نوع المعاملة.",
+            "التقادم والمواعيد النظامية قد تسقط الحق إذا لم يُطالب به.",
+            "التركات تُقسم بعد حصر الإرث وتصفية الحقوق والديون.",
+            "الصلح الموثّق ينهي النزاع غالبًا بسرعة أقل وتكلفة أدنى."
+          ],
+          "steps": [
+            "اجمع المستندات: العقد، الإيصالات، المحادثات، إثبات التحويل.",
+            "حدّد المطالبة برقم واضح مع أساسها.",
+            "أرسل مطالبة مكتوبة قبل الدعوى.",
+            "فكّر في الصلح الموثّق بدلًا من التقاضي إذا كان الطرف الآخر جادًا."
+          ],
+          "law": {"ar": "نظام المعاملات المدنية", "en": "Civil Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Civil dealings are now governed by the Civil Transactions Law, alongside property and inheritance regulations. Evidence is the key to a civil claim.",
+          "points": [
+            "An agreement is proven by writing, or by circumstantial evidence and witnesses depending on the transaction.",
+            "Limitation periods and statutory deadlines can extinguish a right if it is not claimed.",
+            "Estates are divided after the heirs are established and rights and debts are settled.",
+            "A documented settlement usually ends a dispute faster and at lower cost."
+          ],
+          "steps": [
+            "Collect the documents: contract, receipts, messages, proof of transfer.",
+            "State the claim in a clear figure with its basis.",
+            "Send a written demand before filing.",
+            "Consider a documented settlement if the other side is serious."
+          ],
+          "law": {"ar": "نظام المعاملات المدنية", "en": "Civil Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "medical",
+      "ar": "طبي",
+      "en": "Medical",
+      "q": {
+        "ar": [
+          {"t": "هل أنت مريض أم منشأة صحية؟", "o": ["مريض أو أسرة", "منشأة صحية"]},
+          {"t": "ما نوع المسألة؟", "o": ["خطأ طبي", "نزاع مع منشأة", "تأمين صحي", "ملف طبي"]}
+        ],
+        "en": [
+          {"t": "Are you a patient or a health facility?", "o": ["Patient or family", "Health facility"]},
+          {"t": "What is the issue?", "o": ["Medical error", "Dispute with a facility", "Health insurance", "Medical record"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "قضايا الأخطاء الطبية تُبنى على تقرير فني متخصص. الجهة المرجعية للتحقيق الفني هي الهيئة السعودية للتخصصات الصحية واللجان الطبية الشرعية.",
+          "points": [
+            "التقرير الطبي الشرعي هو حجر الأساس، وبدونه يصعب إثبات الخطأ.",
+            "حقك في الحصول على نسخة من ملفك الطبي مقرر نظامًا.",
+            "التعويض يشمل ما يثبت من ضرر، وليس مجرد وقوع مضاعفة.",
+            "مسار الشكوى يبدأ غالبًا بالجهة الصحية ثم اللجنة الطبية الشرعية."
+          ],
+          "steps": [
+            "اطلب نسخة كاملة من الملف الطبي والتقارير والصور.",
+            "احتفظ بكل الفواتير والإثباتات الطبية.",
+            "قدّم شكوى للجهة الصحية المختصة.",
+            "لا توقّع أي مخالصة قبل التقييم الفني."
+          ],
+          "law": {"ar": "نظام المؤسسات الصحية الخاصة واللائحة التنفيذية", "en": "Private Health Institutions Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Medical error claims rest on a specialised technical report. The Saudi Commission for Health Specialties and the forensic medical committees handle technical review.",
+          "points": [
+            "The forensic medical report is the foundation; without it, proving error is difficult.",
+            "Your right to a copy of your medical record is established by regulation.",
+            "Compensation covers proven harm, not merely the occurrence of a complication.",
+            "The complaint path usually starts with the health authority, then the forensic medical committee."
+          ],
+          "steps": [
+            "Request the full medical record, reports, and imaging.",
+            "Keep every invoice and medical proof.",
+            "File a complaint with the competent health authority.",
+            "Do not sign any release before the technical assessment."
+          ],
+          "law": {"ar": "نظام المؤسسات الصحية الخاصة واللائحة التنفيذية", "en": "Private Health Institutions Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "bankruptcy",
+      "ar": "إفلاس",
+      "en": "Bankruptcy",
+      "q": {
+        "ar": [
+          {"t": "هل أنت مدين أم دائن؟", "o": ["مدين", "دائن"]},
+          {"t": "ما الوضع الحالي؟", "o": ["تعثر قبل الإجراءات", "إجراء تصفية أو تسوية", "مطالبة بدين"]}
+        ],
+        "en": [
+          {"t": "Are you a debtor or a creditor?", "o": ["Debtor", "Creditor"]},
+          {"t": "What is the current position?", "o": ["Default before proceedings", "Liquidation or settlement procedure", "Claiming a debt"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "نظام الإفلاس ينظم إجراءات الوقاية والتسوية والتصفية، ويهدف إلى معالجة التعثر بطريقة منظمة تحت إشراف لجنة الإفلاس.",
+          "points": [
+            "إجراءات الوقاية قد تمنع التصفية وتتيح إعادة الهيكلة.",
+            "التسوية مع الدائنين تُوثّق وتُلزم الأطراف بعد الإقرار.",
+            "الديون المضمونة بضمانات لها ترتيب مختلف في التصفية.",
+            "التصرفات التي تُجرى قبل الإجراءات قد تُطعن فيها."
+          ],
+          "steps": [
+            "احصر الديون والالتزامات والأصول بدقة.",
+            "راجع أي إجراء وقائي مناسب لحجم التعثر.",
+            "لا تتصرف في الأصول بعد بدء الإجراءات.",
+            "أبلغ الدائنين وتعامل مع اللجنة وفق المواعيد."
+          ],
+          "law": {"ar": "نظام الإفلاس", "en": "Bankruptcy Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "The Bankruptcy Law regulates preventive, settlement, and liquidation procedures, and aims to deal with financial distress in an orderly way under the Bankruptcy Commission's supervision.",
+          "points": [
+            "Preventive procedures can avoid liquidation and allow restructuring.",
+            "A settlement with creditors is documented and binds the parties once approved.",
+            "Secured debts rank differently in a liquidation.",
+            "Transactions made before proceedings can be challenged."
+          ],
+          "steps": [
+            "List debts, obligations, and assets precisely.",
+            "Assess which preventive procedure fits the scale of the distress.",
+            "Do not dispose of assets once proceedings begin.",
+            "Notify creditors and deal with the Commission within the deadlines."
+          ],
+          "law": {"ar": "نظام الإفلاس", "en": "Bankruptcy Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "arbitration",
+      "ar": "تحكيم وصلح",
+      "en": "Arbitration and settlement",
+      "q": {
+        "ar": [
+          {"t": "هل يوجد شرط تحكيم في العقد؟", "o": ["نعم", "لا", "لا أعرف"]},
+          {"t": "ما المطلوب الآن؟", "o": ["بدء تحكيم", "تنفيذ حكم تحكيم", "إبطال حكم", "صلح"]}
+        ],
+        "en": [
+          {"t": "Is there an arbitration clause in the contract?", "o": ["Yes", "No", "Not sure"]},
+          {"t": "What do you need now?", "o": ["Start arbitration", "Enforce an award", "Set aside an award", "Settlement"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "نظام التحكيم ينظم اتفاق التحكيم وإجراءاته وأثر الحكم. شرط التحكيم الصحيح يمنع اللجوء للقضاء في الموضوع.",
+          "points": [
+            "التحكيم يقوم على اتفاق مكتوب واضح في نطاقه ومركزه.",
+            "حكم التحكيم قابل للتنفيذ بعد إصدار أمر التنفيذ من المحكمة المختصة.",
+            "الإبطال له أسباب محددة، وليس اعتراضًا على النتيجة.",
+            "الصلح الموثّق أسرع وأقل تكلفة من التحكيم في كثير من الحالات."
+          ],
+          "steps": [
+            "راجع نص شرط التحكيم حرفيًا.",
+            "حدّد المركز والقواعد وعدد المحكمين.",
+            "احفظ المستندات وأرسل الإخطار كما يقتضيه الشرط.",
+            "استشر قبل توقيع أي صلح ينهي النزاع نهائيًا."
+          ],
+          "law": {"ar": "نظام التحكيم", "en": "Arbitration Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "The Arbitration Law governs the arbitration agreement, its procedure, and the effect of an award. A valid arbitration clause keeps the merits out of court.",
+          "points": [
+            "Arbitration rests on a clear written agreement covering scope and seat.",
+            "An award is enforceable once the competent court issues an enforcement order.",
+            "Setting an award aside has specific grounds; it is not an appeal on the result.",
+            "A documented settlement is often faster and cheaper than arbitration."
+          ],
+          "steps": [
+            "Read the arbitration clause word for word.",
+            "Identify the seat, the rules, and the number of arbitrators.",
+            "Preserve the documents and give notice as the clause requires.",
+            "Take advice before signing a settlement that ends the dispute for good."
+          ],
+          "law": {"ar": "نظام التحكيم", "en": "Arbitration Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "insurance",
+      "ar": "تأمين",
+      "en": "Insurance",
+      "q": {
+        "ar": [
+          {"t": "ما نوع التأمين؟", "o": ["تأمين مركبات", "تأمين طبي", "تأمين أضرار", "تأمين بحري"]},
+          {"t": "ما المشكلة؟", "o": ["رفض تعويض", "تأخير في السداد", "تقدير الضرر", "إلغاء الوثيقة"]}
+        ],
+        "en": [
+          {"t": "What type of insurance?", "o": ["Motor", "Medical", "Property", "Marine"]},
+          {"t": "What is the problem?", "o": ["Claim refused", "Delay in payment", "Damage assessment", "Policy cancelled"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "عقد التأمين يحدد التغطية والاستثناءات، والتأمين في المملكة يخضع لرقابة البنك المركزي السعودي، واللجان المتخصصة تنظر في المنازعات التأمينية.",
+          "points": [
+            "الاستثناءات في الوثيقة هي أهم ما يحدد قبول المطالبة أو رفضها.",
+            "الإبلاغ في الوقت المحدد شرط جوهري في كثير من الوثائق.",
+            "تقدير الضرر من جهة محايدة قد يغيّر نتيجة المطالبة.",
+            "رفض المطالبة ليس نهاية الطريق؛ هناك تظلم ثم لجنة."
+          ],
+          "steps": [
+            "اقرأ الوثيقة والاستثناءات وشروط الإبلاغ.",
+            "قدّم المطالبة كتابيًا واحتفظ بالرقم المرجعي.",
+            "اطلب سبب الرفض مكتوبًا.",
+            "قدّم شكوى للبنك المركزي ثم للجنة المختصة إن لزم."
+          ],
+          "law": {"ar": "نظام مراقبة شركات التأمين التعاوني", "en": "Cooperative Insurance Companies Control Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "The insurance contract defines cover and exclusions. Insurance in the Kingdom is supervised by the Saudi Central Bank, and specialised committees hear insurance disputes.",
+          "points": [
+            "The policy's exclusions are the main determinant of whether a claim is paid.",
+            "Reporting within the stated period is a substantive condition in many policies.",
+            "An independent damage assessment can change the outcome of a claim.",
+            "A refusal is not the end: there is a complaint step, then a committee."
+          ],
+          "steps": [
+            "Read the policy, its exclusions, and the reporting conditions.",
+            "Submit the claim in writing and keep the reference number.",
+            "Ask for the reason for refusal in writing.",
+            "Complain to the Central Bank, then to the competent committee if needed."
+          ],
+          "law": {"ar": "نظام مراقبة شركات التأمين التعاوني", "en": "Cooperative Insurance Companies Control Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "enforcement",
+      "ar": "تنفيذ أحكام",
+      "en": "Enforcement",
+      "q": {
+        "ar": [
+          {"t": "هل لديك سند تنفيذي؟", "o": ["حكم قضائي", "سند لأمر أو شيك", "عقد موثق", "لا"]},
+          {"t": "ما المطلوب؟", "o": ["تقديم طلب تنفيذ", "تعثر المدين", "إيقاف إجراء", "اعتراض"]}
+        ],
+        "en": [
+          {"t": "Do you hold an enforcement instrument?", "o": ["A court judgment", "A promissory note or cheque", "A notarised contract", "No"]},
+          {"t": "What do you need?", "o": ["File an enforcement request", "Debtor has no assets", "Stop an enforcement step", "Object"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "نظام التنفيذ يتيح تنفيذ الأحكام والسندات والأوراق التجارية عبر محكمة التنفيذ، وله إجراءات صارمة تجاه المماطلة.",
+          "points": [
+            "السند التنفيذي يجب أن يكون واضحًا ومحدد المبلغ والمدة.",
+            "محكمة التنفيذ تستخدم إجراءات حجز ومنع سفر بحق المماطل.",
+            "للمنفذ ضده حق الاعتراض في حالات محددة.",
+            "الإعسار يثبت بإجراءات ولا يعني سقوط الدين."
+          ],
+          "steps": [
+            "تأكد أن السند قابل للتنفيذ نظامًا.",
+            "قدّم طلب التنفيذ إلكترونيًا مع المستندات.",
+            "تابع إجراءات الإبلاغ والحجز.",
+            "سجّل كل تواصل مع المدين كتابيًا."
+          ],
+          "law": {"ar": "نظام التنفيذ", "en": "Enforcement Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "The Enforcement Law allows judgments, instruments, and commercial papers to be enforced through the enforcement court, with strict measures against delay.",
+          "points": [
+            "The instrument must clearly state the amount and the due date.",
+            "The enforcement court can attach assets and impose a travel ban on a delaying debtor.",
+            "The debtor has a right to object in defined circumstances.",
+            "Insolvency is established through procedure and does not extinguish the debt."
+          ],
+          "steps": [
+            "Confirm the instrument is enforceable by regulation.",
+            "File the enforcement request electronically with the documents.",
+            "Follow up on notification and attachment steps.",
+            "Record all contact with the debtor in writing."
+          ],
+          "law": {"ar": "نظام التنفيذ", "en": "Enforcement Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "debt",
+      "ar": "تحصيل ديون",
+      "en": "Debt collection",
+      "q": {
+        "ar": [
+          {"t": "هل الدين موثق؟", "o": ["سند أو شيك", "عقد أو فاتورة", "وعد غير مكتوب"]},
+          {"t": "ما حالة المدين؟", "o": ["يماطل", "منكر للدين", "متوقف عن السداد"]}
+        ],
+        "en": [
+          {"t": "Is the debt documented?", "o": ["Promissory note or cheque", "Contract or invoice", "Verbal only"]},
+          {"t": "What is the debtor doing?", "o": ["Delaying", "Denying the debt", "Stopped paying"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "تحصيل الدين يعتمد على قوة السند. السند التنفيذي يختصر الطريق، أما الدين غير الموثق فيحتاج دعوى وإثبات.",
+          "points": [
+            "السند لأمر والشيك الموثقان أسرع طريق للتنفيذ.",
+            "الإقرار الكتابي بالدين يعزز الموقف كثيرًا.",
+            "التقادم قد يضعف المطالبة إذا طال الإهمال.",
+            "التسوية بمقابل أو بجدول سداد غالبًا أفضل من انتظار طويل."
+          ],
+          "steps": [
+            "احصر المبلغ مع أساسه وتواريخه.",
+            "احصل على إقرار كتابي من المدين إن أمكن.",
+            "أرسل مطالبة رسمية قبل التنفيذ أو الدعوى.",
+            "قارن بين التنفيذ والدعوى بحسب نوع السند."
+          ],
+          "law": {"ar": "نظام التنفيذ ونظام المعاملات التجارية", "en": "Enforcement Law and Commercial Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Collecting a debt depends on the strength of the instrument. An enforceable instrument shortens the route; an undocumented debt needs a claim and proof.",
+          "points": [
+            "A promissory note or a documented cheque is the fastest route to enforcement.",
+            "A written acknowledgement of the debt strengthens your position considerably.",
+            "Limitation periods can weaken a claim if it is neglected too long.",
+            "A settlement for consideration or a payment plan is often better than a long wait."
+          ],
+          "steps": [
+            "Set out the amount with its basis and dates.",
+            "Obtain a written acknowledgement from the debtor if possible.",
+            "Send a formal demand before enforcement or litigation.",
+            "Compare enforcement and litigation based on the instrument type."
+          ],
+          "law": {"ar": "نظام التنفيذ ونظام المعاملات التجارية", "en": "Enforcement Law and Commercial Transactions Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "family",
+      "ar": "أحوال شخصية",
+      "en": "Personal status",
+      "q": {
+        "ar": [
+          {"t": "ما الموضوع؟", "o": ["طلاق أو خلع", "نفقة أو حضانة", "ميراث", "زواج أو عقد"]},
+          {"t": "هل هناك إجراء قضائي قائم؟", "o": ["نعم", "لا"]}
+        ],
+        "en": [
+          {"t": "What is the matter?", "o": ["Divorce or khul", "Maintenance or custody", "Inheritance", "Marriage contract"]},
+          {"t": "Is there an existing court case?", "o": ["Yes", "No"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "أحوال الشخصية يحكمها نظام الأحوال الشخصية إلى جانب الأنظمة والإجراءات أمام محاكم الأحوال الشخصية، والأصل فيها مراعاة مصلحة الأبناء.",
+          "points": [
+            "الحضانة والنفقة تُقدّر بحسب المصلحة والحالة المالية.",
+            "الاتفاق الموثق يقلل النزاع ويسرّع الإجراء.",
+            "الصلح والوساطة الأسرية خطوة معتمدة قبل بعض الدعاوى.",
+            "المواعيد والإجراءات الشكلية مهمة جدًا في هذه الدعاوى."
+          ],
+          "steps": [
+            "اجمع عقود الزواج والمستندات المالية.",
+            "حدّد المطلوب بدقة: نفقة، حضانة، زيارة، تقسيم.",
+            "اسعَ للوساطة الأسرية أو الصلح الموثق.",
+            "لا توقّع تنازلًا قبل فهم أثره النظامي."
+          ],
+          "law": {"ar": "نظام الأحوال الشخصية", "en": "Personal Status Law", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Personal status is governed by the Personal Status Law alongside the procedures of the personal status courts, with the children's interest as a guiding principle.",
+          "points": [
+            "Custody and maintenance are assessed by the child's interest and the financial position.",
+            "A documented agreement reduces conflict and speeds up the process.",
+            "Family mediation and settlement are a recognised step before some claims.",
+            "Deadlines and formal steps matter a great deal in these cases."
+          ],
+          "steps": [
+            "Collect the marriage contract and financial documents.",
+            "State precisely what you seek: maintenance, custody, visitation, division.",
+            "Pursue family mediation or a documented settlement.",
+            "Do not sign a waiver before understanding its legal effect."
+          ],
+          "law": {"ar": "نظام الأحوال الشخصية", "en": "Personal Status Law", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    },
+    {
+      "id": "cases",
+      "ar": "قضايا (عام)",
+      "en": "General cases",
+      "q": {
+        "ar": [
+          {"t": "هل أنت مدّعٍ أم مدّعى عليه؟", "o": ["مدّعٍ", "مدّعى عليه"]},
+          {"t": "في أي مرحلة أنت؟", "o": ["قبل الدعوى", "دعوى قائمة", "حكم صادر"]}
+        ],
+        "en": [
+          {"t": "Are you the claimant or the defendant?", "o": ["Claimant", "Defendant"]},
+          {"t": "At what stage are you?", "o": ["Before filing", "Case filed", "Judgment issued"]}
+        ]
+      },
+      "answer": {
+        "ar": {
+          "summary": "القضايا أمام المحاكم العامة والتجارية تمر بمراحل: الدعوى، التبادل، الجلسات، ثم الحكم. لكل مرحلة إجراء ومواعيد.",
+          "points": [
+            "المذكرات الجوابية والختامية هي التي تصنع الفرق عمليًا.",
+            "الحضور في المواعيد إلزامي، والتخلف قد يترتب عليه أثر نظامي.",
+            "الطعن في الحكم له مدة محددة من تاريخ الإبلاغ.",
+            "التنفيذ خطوة مستقلة بعد اكتساب الحكم القطعية."
+          ],
+          "steps": [
+            "اجمع المستندات ورتبها زمنيًا.",
+            "اكتب الوقائع بترتيب واضح ومختصر.",
+            "احضر الجلسات واستعد لكل مذكرة.",
+            "راجع الحكم مع مختص قبل انتهاء مدة الطعن."
+          ],
+          "law": {"ar": "نظام المرافعات الشرعية ونظام المرافعات أمام ديوان المظالم", "en": "Sharia Procedure Law and Board of Grievances procedure", "url": "https://laws.boe.gov.sa/"}
+        },
+        "en": {
+          "summary": "Cases before the general and commercial courts move through filing, exchange of memoranda, hearings, and judgment. Each stage has its own steps and deadlines.",
+          "points": [
+            "Response and closing memoranda are what make the practical difference.",
+            "Attendance at hearings is mandatory, and absence can carry legal consequences.",
+            "An appeal has a fixed period from the date of notification.",
+            "Enforcement is a separate step once the judgment becomes final."
+          ],
+          "steps": [
+            "Collect the documents and order them chronologically.",
+            "Write the facts clearly and briefly.",
+            "Attend the hearings and prepare for each memorandum.",
+            "Have the judgment reviewed before the appeal period expires."
+          ],
+          "law": {"ar": "نظام المرافعات الشرعية ونظام المرافعات أمام ديوان المظالم", "en": "Sharia Procedure Law and Board of Grievances procedure", "url": "https://laws.boe.gov.sa/"}
+        }
+      }
+    }
+  ],
+  "encyclopedia": [
+    {
+      "id": "civil-transactions",
+      "ar": "نظام المعاملات المدنية",
+      "en": "Civil Transactions Law",
+      "ar_def": "النظام الأساسي للمعاملات المدنية في المملكة: العقود، الالتزامات، الضرر، الملكية، وأحكام الإثبات المدنية.",
+      "en_def": "The core statute for civil transactions in the Kingdom: contracts, obligations, liability, property, and civil evidence.",
+      "ar_topics": ["أحكام عامة ومصادر الالتزام", "انعقاد العقد وآثاره", "الالتزامات والوفاء والإخلال", "المسؤولية عن الضرر", "الملكية والحقوق العينية"],
+      "en_topics": ["General provisions and sources of obligation", "Contract formation and effect", "Performance and breach", "Liability for harm", "Ownership and rights in rem"]
+    },
+    {
+      "id": "labor",
+      "ar": "نظام العمل",
+      "en": "Labor Law",
+      "ar_def": "ينظم علاقة العمل: عقد العمل، الأجور، ساعات العمل، الإجازات، إنهاء العقد، مكافأة نهاية الخدمة، والجزاءات التأديبية.",
+      "en_def": "Governs the employment relationship: the employment contract, wages, working hours, leave, termination, end-of-service benefit, and discipline.",
+      "ar_topics": ["عقد العمل وحقوق الطرفين", "الأجور وساعات العمل والإجازات", "إنهاء العقد ومكافأة نهاية الخدمة", "الجزاءات والتفتيش العمالي", "لجان تسوية الخلافات العمالية"],
+      "en_topics": ["The employment contract and both parties' rights", "Wages, hours, and leave", "Termination and end-of-service benefit", "Discipline and labor inspection", "Labor dispute committees"]
+    },
+    {
+      "id": "companies",
+      "ar": "نظام الشركات",
+      "en": "Companies Law",
+      "ar_def": "ينظم أنواع الشركات التجارية، التأسيس، رأس المال، الحوكمة، الجمعيات العامة، وإجراءات التصفية.",
+      "en_def": "Governs commercial company forms, incorporation, capital, governance, general assemblies, and liquidation.",
+      "ar_topics": ["أنواع الشركات وشروط التأسيس", "رأس المال والحصص والأسهم", "مجلس الإدارة والجمعية العامة", "الحوكمة والمسؤولية", "التصفية والاندماج"],
+      "en_topics": ["Company types and incorporation", "Capital, shares, and quotas", "Board and general assembly", "Governance and liability", "Liquidation and mergers"]
+    },
+    {
+      "id": "procedure",
+      "ar": "نظام المرافعات الشرعية",
+      "en": "Sharia Procedure Law",
+      "ar_def": "ينظم إجراءات التقاضي أمام المحاكم: الدعوى، الاختصاص، الإثبات، الجلسات، الأحكام، والطعن.",
+      "en_def": "Sets litigation procedure before the courts: filing, jurisdiction, evidence, hearings, judgments, and appeals.",
+      "ar_topics": ["الاختصاص والدعوى", "الإثبات والشهود والمستندات", "الجلسات والمذكرات", "الأحكام والطعن", "التنفيذ"],
+      "en_topics": ["Jurisdiction and filing", "Evidence, witnesses, and documents", "Hearings and memoranda", "Judgments and appeals", "Enforcement"]
+    },
+    {
+      "id": "bankruptcy",
+      "ar": "نظام الإفلاس",
+      "en": "Bankruptcy Law",
+      "ar_def": "ينظم إجراءات الوقاية من الإفلاس والتسوية والتصفية، وحقوق الدائنين، وإدارة أموال المدين تحت إشراف لجنة الإفلاس.",
+      "en_def": "Regulates preventive procedures, settlement, and liquidation, creditor rights, and administration of the debtor's assets under the Bankruptcy Commission.",
+      "ar_topics": ["إجراءات الوقاية", "التسوية مع الدائنين", "التصفية", "ترتيب الديون والضمانات", "آثار الإجراءات على العقود"],
+      "en_topics": ["Preventive procedures", "Settlement with creditors", "Liquidation", "Ranking of debts and securities", "Effect of proceedings on contracts"]
+    },
+    {
+      "id": "arbitration",
+      "ar": "نظام التحكيم",
+      "en": "Arbitration Law",
+      "ar_def": "ينظم اتفاق التحكيم، تشكيل هيئة التحكيم، إجراءات التحكيم، إصدار الحكم، وبطلان الحكم وتنفيذه.",
+      "en_def": "Governs the arbitration agreement, constitution of the tribunal, procedure, the award, annulment, and enforcement.",
+      "ar_topics": ["اتفاق التحكيم", "هيئة التحكيم واختصاصها", "إجراءات التحكيم", "حكم التحكيم وتصحيحه", "البطلان والتنفيذ"],
+      "en_topics": ["The arbitration agreement", "The tribunal and its jurisdiction", "Arbitral procedure", "The award and its correction", "Annulment and enforcement"]
+    },
+    {
+      "id": "insurance",
+      "ar": "نظام مراقبة شركات التأمين التعاوني",
+      "en": "Cooperative Insurance Companies Control Law",
+      "ar_def": "ينظم نشاط التأمين التعاوني وإعادة التأمين، الترخيص، الملاءة المالية، وحماية المؤمن لهم.",
+      "en_def": "Regulates cooperative insurance and reinsurance activity, licensing, solvency, and policyholder protection.",
+      "ar_topics": ["الترخيص والنشاط", "الملاءة المالية والاحتياطيات", "الوثائق والتغطية", "المطالبات والتعويض", "الرقابة والجزاءات"],
+      "en_topics": ["Licensing and activity", "Solvency and reserves", "Policies and cover", "Claims and compensation", "Supervision and penalties"]
+    },
+    {
+      "id": "enforcement",
+      "ar": "نظام التنفيذ",
+      "en": "Enforcement Law",
+      "ar_def": "ينظم تنفيذ الأحكام والسندات التنفيذية والأوراق التجارية، وإجراءات الحجز والمنع والاعتراض.",
+      "en_def": "Regulates enforcement of judgments, enforceable instruments, and commercial papers, including attachment, travel bans, and objections.",
+      "ar_topics": ["السندات التنفيذية", "إجراءات التنفيذ", "الحجز والمنع من السفر", "الاعتراض والإعسار", "التوزيع على الدائنين"],
+      "en_topics": ["Enforceable instruments", "Enforcement steps", "Attachment and travel bans", "Objections and insolvency", "Distribution to creditors"]
+    },
+    {
+      "id": "personal-status",
+      "ar": "نظام الأحوال الشخصية",
+      "en": "Personal Status Law",
+      "ar_def": "ينظم الزواج والطلاق والخلع والنفقة والحضانة والوصاية والوصية والميراث.",
+      "en_def": "Governs marriage, divorce, khul, maintenance, custody, guardianship, wills, and inheritance.",
+      "ar_topics": ["الزواج وآثاره", "الطلاق والخلع", "النفقة والحضانة", "الوصاية والولاية", "الوصية والميراث"],
+      "en_topics": ["Marriage and its effects", "Divorce and khul", "Maintenance and custody", "Guardianship", "Wills and inheritance"]
+    },
+    {
+      "id": "ecommerce",
+      "ar": "نظام التجارة الإلكترونية",
+      "en": "E-Commerce Law",
+      "ar_def": "ينظم التعاملات الإلكترونية وحماية المستهلك في التجارة الإلكترونية، والالتزامات على المتجر الإلكتروني.",
+      "en_def": "Regulates electronic transactions and consumer protection in e-commerce, and the obligations placed on online stores.",
+      "ar_topics": ["الالتزامات على المتجر", "الإفصاح والمعلومات", "الإعلانات التجارية", "حقوق المستهلك", "الرقابة"],
+      "en_topics": ["Store obligations", "Disclosure and information", "Commercial advertising", "Consumer rights", "Supervision"]
+    }
+  ],
+  "encyclopedia_note": {
+    "ar": "المصدر الرسمي لكل نظام هو بوابة هيئة الخبراء بمجلس الوزراء. أرقام المواد ونصوصها تُدرج من النص الرسمي المنشور على البوابة، ولم يُدرج هنا أي رقم مادة غير مؤكد.",
+    "en": "The official source for each law is the Bureau of Experts portal at the Council of Ministers. Article numbers and text are taken from the official published version; no unverified article number is included here."
+  }
+}

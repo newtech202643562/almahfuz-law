@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# demo build: remove this file (or allow crawling) when the design goes live
