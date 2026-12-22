@@ -3108,3 +3108,26 @@ html[lang="en"] .brand, html[lang="en"] .btn { font-family: var(--font-en); }
 }
 .pillar { border-inline-start-color: var(--line); }
 .enc-link { border-bottom-color: var(--line); }
+
+/* ==========================================================================
+   v38 - the hero carries its two paths, and the artwork reads
+   ========================================================================== */
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.hero-actions .btn { min-height: 50px; }
+.hero.hero-home .hero-bg { opacity: 0.62; filter: contrast(1.08) brightness(1.22); }
+.hero-home::after,
+html[dir="ltr"] .hero-home::after {
+  background: linear-gradient(180deg,
+    rgba(15, 25, 37, 0.45) 0%,
+    rgba(15, 25, 37, 0.5) 55%,
+    rgba(15, 25, 37, 0.9) 100%);
+}
+@media (max-width: 720px) {
+  .hero-actions { gap: 10px; margin-top: 22px; }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+}
+
+/* the artwork stays monochrome, just brighter; the secondary hero button reads on navy */
+.hero.hero-home .hero-bg { filter: grayscale(1) contrast(1.1) brightness(1.28); }
+.hero .btn-outline { color: var(--white); border-color: rgba(255, 255, 255, 0.55); }
+.hero .btn-outline:hover, .hero .btn-outline:focus-visible, .hero .btn-outline:active { color: var(--navy); }
