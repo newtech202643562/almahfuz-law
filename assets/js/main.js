@@ -190,8 +190,23 @@
   }
 
   if ("serviceWorker" in navigator) {
+    var hadController = !!navigator.serviceWorker.controller;
+    var reloading = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      /* a new worker took over: one reload picks up the new pages */
+      if (!hadController || reloading) return;
+      reloading = true;
+      window.location.reload();
+    });
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/almahfuz-law/sw.js").catch(function () {
+      navigator.serviceWorker.register("/almahfuz-law/sw.js").then(function (reg) {
+        reg.update();
+        setInterval(function () { reg.update(); }, 30 * 60 * 1000);
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState === "visible") reg.update();
+        });
+        if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage("skip-waiting");
+      }).catch(function () {
         /* offline support is a bonus; the site works without it */
       });
     });
