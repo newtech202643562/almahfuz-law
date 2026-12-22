@@ -4031,3 +4031,12 @@ main > .cta-band { padding-block: 64px; }
   .contact-grid { gap: 24px; }
   .client-list { gap: 16px; }
 }
+
+/* one gutter on the whole page: header, main and footer share the 20px phone gutter */
+@media (max-width: 860px) {
+  .site-header .container { padding-inline: 20px; }
+  .site-footer > .container.footer-bottom { padding-inline: 20px !important; }
+}
+@media (max-width: 400px) {
+  .site-header .container { padding-inline: 20px; }
+}
