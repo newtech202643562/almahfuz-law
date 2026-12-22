@@ -3794,3 +3794,81 @@ html[data-theme="dark"] .doctor-photo::before {
     padding-block: clamp(56px, 6vw, 84px) calc(clamp(56px, 6vw, 84px) + 6px);
   }
 }
+
+/* ==========================================================================
+   v37 — the footer as one measured grid of four, and a clear strip for the FAB
+   ========================================================================== */
+.site-footer { padding-bottom: 90px; }
+@media (max-width: 860px) { .site-footer { padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px)); } }
+
+@media (min-width: 861px) {
+  /* one row, four equal columns, equal heights, the whole container width */
+  .site-footer > .container.footer-grid-4 {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 40px !important;
+    align-items: stretch;
+    padding-block: 0 !important;
+    padding-inline: 24px !important;
+    border-bottom: 0 !important;
+  }
+  .footer-grid-4 > * { min-width: 0; }
+  .footer-grid-4 > .footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  /* every column starts on one line: same header size, same top margin */
+  .footer-grid-4 .footer-acc > summary,
+  .footer-grid-4 .footer-place > summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 14px;
+    min-height: 20px;
+    pointer-events: none;
+    cursor: default;
+  }
+  .footer-grid-4 .footer-acc > summary::after { display: none; }
+  .footer-grid-4 .footer-acc > ul,
+  .footer-grid-4 .footer-acc > div { display: block !important; }
+  .footer-grid-4 .footer-place-body { display: block !important; }
+  .footer-grid-4 .footer-brand img { margin-bottom: 12px; }
+  .footer-grid-4 .footer-contact-list { margin-top: 14px; }
+}
+
+/* icons sit on the right of their text, on one axis in every block */
+.footer-contact-list li { flex-direction: row; align-items: flex-start; justify-content: flex-start; }
+.footer-contact-list .ic { margin-top: 3px; }
+.footer-addr { flex-direction: row; align-items: flex-start; }
+
+/* the copyright sits on the grid's own axis, and the divider above it */
+.site-footer > .container.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start !important;
+  text-align: start !important;
+  align-items: center;
+  gap: 8px 18px;
+  padding-inline: 24px !important;
+  margin-inline: auto;
+  padding-block: 18px 0;
+  border-top: 1px solid rgba(194, 161, 94, 0.22);
+  border-bottom: 0;
+  max-width: 1220px;
+}
+.site-footer > .container.footer-bottom p { text-align: start; margin: 0; }
+
+@media (max-width: 860px) {
+  .site-footer > .container.footer-bottom {
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    text-align: start !important;
+    padding-inline: 18px !important;
+    padding-block: 16px 0;
+  }
+  .site-footer > .container.footer-bottom p { margin: 0; text-align: start !important; }
+  .footer-place { border-bottom: 1px solid rgba(255, 255, 255, 0.09); }
+  .footer-place > summary { padding-block: 0; }
+}

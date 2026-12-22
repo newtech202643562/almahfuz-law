@@ -186,9 +186,16 @@
   } catch (err) {
     chipDismissed = false;
   }
+  var footerEl = document.querySelector(".site-footer");
+  function footerInView() {
+    if (!footerEl) return false;
+    var r = footerEl.getBoundingClientRect();
+    return r.top < window.innerHeight - 80;
+  }
   function maybeShowChip() {
     if (!installChip || !deferredPrompt || chipDismissed) return;
     if (window.scrollY < window.innerHeight * 1.2) return;
+    if (footerInView()) return;
     installChip.classList.add("is-visible");
     window.removeEventListener("scroll", maybeShowChip);
     setTimeout(function () {
@@ -200,6 +207,12 @@
     deferredPrompt = e;
     window.addEventListener("scroll", maybeShowChip, { passive: true });
   });
+  window.addEventListener("scroll", function () {
+    if (installChip && installChip.classList.contains("is-visible") && footerInView()) {
+      installChip.classList.remove("is-visible");
+    }
+  }, { passive: true });
+
   if (installChip) {
     installChip.addEventListener("click", function (ev) {
       if (ev.target.classList.contains("dismiss")) {
