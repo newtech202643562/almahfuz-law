@@ -20,6 +20,7 @@
   var options = document.getElementById("assistant-options");
   var fab = document.getElementById("assistant-fab");
   var closeBtn = document.getElementById("assistant-close");
+  var inline = !!panel && panel.getAttribute("data-inline") === "true";
   var KB = null;
   var ENDPOINT = (root.dataset.endpoint || "").trim();
   var state = { topic: null, step: 0, answers: [], done: false };
@@ -89,6 +90,7 @@
   }
 
   function start() {
+    if (!KB) return;
     state = { topic: null, step: 0, answers: [], done: false };
     log.innerHTML = "";
     bubble("bot", t("greeting"));
@@ -256,28 +258,41 @@
   }
 
   function open() {
+    if (!panel) return;
     panel.hidden = false;
     root.classList.add("is-open");
-    fab.setAttribute("aria-expanded", "true");
+    if (fab) fab.setAttribute("aria-expanded", "true");
     if (!log.childElementCount) start();
     log.scrollTop = log.scrollHeight;
   }
 
   function close() {
+    if (!panel) return;
     panel.hidden = true;
     root.classList.remove("is-open");
-    fab.setAttribute("aria-expanded", "false");
-    fab.focus();
+    if (fab) {
+      fab.setAttribute("aria-expanded", "false");
+      fab.focus();
+    }
   }
 
-  fab.addEventListener("click", function () {
-    if (panel.hidden) open();
-    else close();
-  });
-  closeBtn.addEventListener("click", close);
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !panel.hidden) close();
-  });
+  if (inline) {
+    /* the assistant page shows the conversation in place, no card over the page */
+    open();
+  } else {
+    if (fab) {
+      fab.addEventListener("click", function (e) {
+        if (fab.tagName === "A") return;
+        e.preventDefault();
+        if (panel && panel.hidden) open();
+        else close();
+      });
+    }
+    if (closeBtn) closeBtn.addEventListener("click", close);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && panel && !panel.hidden) close();
+    });
+  }
 
   fetch("/almahfuz-law/assets/data/kb.json")
     .then(function (r) {
@@ -293,13 +308,14 @@
       }
       if (saved && saved.topic && topicById(saved.topic)) {
         state = saved;
-      } else {
-        start();
       }
+      if (!log.childElementCount) start();
     })
     .catch(function () {
       /* if the knowledge base cannot load, the button stays inert rather than guessing */
-      fab.disabled = true;
-      fab.title = lang === "en" ? "Assistant unavailable" : "المساعد غير متاح";
+      if (fab) {
+        fab.disabled = true;
+        fab.title = lang === "en" ? "Assistant unavailable" : "المساعد غير متاح";
+      }
     });
 })();

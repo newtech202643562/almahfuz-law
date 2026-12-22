@@ -38,15 +38,6 @@
     onScroll();
   }
 
-  /* --------------------------------------------------------------- assistant */
-  var fab = document.getElementById("assistant-fab");
-  var tabAssistant = document.getElementById("tab-assistant");
-  if (tabAssistant && fab) {
-    tabAssistant.addEventListener("click", function () {
-      fab.click();
-      tabAssistant.classList.toggle("is-active", !document.getElementById("assistant-panel").hidden);
-    });
-  }
 
   /* ------------------------------------------------------------ scroll reveal */
   var io = null;
@@ -224,16 +215,17 @@
     else if (wide.addListener) wide.addListener(syncAcc);
   }
 
-  /* map: click-to-load so the block never shows an empty embed */
-  var mapBtn = document.getElementById("map-load");
+  /* map: the embed loads with the page; the fallback only takes over if it fails */
   var mapFrame = document.getElementById("map-frame");
   var mapWrap = document.getElementById("map-wrap");
-  if (mapBtn && mapFrame && mapWrap) {
-    mapBtn.addEventListener("click", function () {
-      mapFrame.src = mapBtn.getAttribute("data-map-src");
-      mapWrap.classList.add("is-loaded");
-      mapFrame.focus({ preventScroll: true });
-    });
+  if (mapFrame && mapWrap) {
+    var mapSettled = false;
+    var mapOk = function () { mapSettled = true; mapWrap.classList.remove("is-failed"); };
+    var mapFail = function () { if (!mapSettled) { mapSettled = true; mapWrap.classList.add("is-failed"); } };
+    mapFrame.addEventListener("load", mapOk);
+    mapFrame.addEventListener("error", mapFail);
+    setTimeout(mapFail, 9000);
+    if (navigator.onLine === false) mapFail();
   }
 
 /* ------------------------------------------------ contact form: hand-off + state
