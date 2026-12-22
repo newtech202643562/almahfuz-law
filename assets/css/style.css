@@ -3704,3 +3704,14 @@ body:has(.install-chip.is-visible) {
 /* the portrait band clips its own decoration, never the page */
 main > section.founder-band, main > section.section.doctor { overflow: clip; }
 .founder-grid, .doctor-grid { max-width: 100%; }
+
+/* anchors land below the fixed demo bar and the sticky header */
+[id] { scroll-margin-top: 140px; }
+@media (max-width: 860px) { [id] { scroll-margin-top: 128px; } }
+
+/* the hover lift is immediate, the reveal keeps its stagger */
+.svc-card:hover, .card:hover, .enc-card:hover { transition-delay: 0s; }
+
+/* override the older 96px anchor offset: fixed demo bar + sticky header = 124px */
+html body main [id], html body [id] { scroll-margin-top: 140px; }
+@media (max-width: 860px) { html body main [id], html body [id] { scroll-margin-top: 128px; } }

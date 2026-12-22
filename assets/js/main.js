@@ -98,7 +98,15 @@
     return href.indexOf("/") === 0 && href.indexOf("//") !== 0;
   }
 
-  function navigate(href, push) {
+  function scrollToHash(hash) {
+    if (!hash || hash.length < 2) return;
+    var el = document.getElementById(hash.slice(1));
+    if (!el) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  }
+
+  function navigate(href, push, hash) {
     fetch(href, { credentials: "same-origin" })
       .then(function (r) {
         if (!r.ok) throw new Error("bad status");
@@ -118,8 +126,12 @@
           var d = doc.querySelector('meta[name="description"]');
           var cur = document.querySelector('meta[name="description"]');
           if (d && cur) cur.setAttribute("content", d.getAttribute("content"));
-          if (push !== false) history.pushState({}, "", href);
-          window.scrollTo(0, 0);
+          if (push !== false) history.pushState({}, "", href + (hash || ""));
+          if (hash) {
+            scrollToHash(hash);
+          } else {
+            window.scrollTo(0, 0);
+          }
           markActive(href);
           initReveal();
           closeMenu();
@@ -141,14 +153,24 @@
     if (!a) return;
     var href = a.getAttribute("href");
     if (!href || a.target || a.hasAttribute("download")) return;
-    if (!sameSite(href) || href.indexOf("#") === 0) return;
+    if (!sameSite(href)) return;
+    if (href.indexOf("#") === 0) return;
+    var hPos = href.indexOf("#");
+    var hHash = hPos > -1 ? href.slice(hPos) : "";
+    var hPath = hPos > -1 ? href.slice(0, hPos) : href;
+    if (hHash && hPath === location.pathname) {
+      ev.preventDefault();
+      if (history.pushState) history.pushState({}, "", hHash);
+      scrollToHash(hHash);
+      return;
+    }
     if (href === location.pathname) {
       ev.preventDefault();
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
     ev.preventDefault();
-    navigate(href);
+    navigate(hPath, true, hHash);
   });
 
   window.addEventListener("popstate", function () {
