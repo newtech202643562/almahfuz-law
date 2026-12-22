@@ -3218,3 +3218,187 @@ main > section.section-navy .text-link:not(.light):hover {
 main > section.section-navy .split-media img { box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.6); }
 main > section.section-navy .tag-list li,
 main > section.section-navy .tag-list a { color: rgba(255, 255, 255, 0.86); border-color: rgba(194, 161, 94, 0.45); }
+
+
+/* ==========================================================================
+   v25 — the footer gets out of the way: less air, one nav column, tight type
+   ========================================================================== */
+.site-footer {
+  padding-top: clamp(34px, 3.6vw, 52px);
+  padding-bottom: clamp(20px, 2.2vw, 28px);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.footer-top {
+  align-items: start;
+  padding-bottom: clamp(18px, 2.2vw, 28px);
+}
+@media (min-width: 861px) {
+  .footer-top { grid-template-columns: 1.15fr 1fr; }
+}
+.footer-brand img { height: 30px; width: auto; margin-bottom: 9px; }
+.footer-wordmark {
+  color: var(--white);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  margin: 0;
+  max-width: none;
+  white-space: nowrap;
+}
+.footer-contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.footer-contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.footer-contact-list .ic { color: var(--gold); flex: none; }
+.footer-contact-list a { color: rgba(255, 255, 255, 0.88); text-decoration: none; line-height: 1.4; }
+.footer-contact-list a:hover { color: var(--gold); }
+.footer-dot { color: rgba(255, 255, 255, 0.38); }
+
+.footer-cols {
+  gap: clamp(20px, 3vw, 44px);
+  padding-block: clamp(16px, 2vw, 24px);
+}
+@media (min-width: 861px) {
+  .footer-cols { grid-template-columns: 1fr 1.5fr; }
+}
+.site-footer h3,
+.footer-acc > summary { margin-bottom: 7px; }
+.footer-acc[open] > summary { margin-bottom: 7px; }
+.footer-acc ul { padding-top: 0; margin: 0; }
+.footer-list { margin: 0; padding: 0; }
+.footer-list li { margin-bottom: 7px; line-height: 1.4; }
+.footer-list li:last-child { margin-bottom: 0; }
+.footer-list a { line-height: 1.4; display: inline-block; }
+.footer-place h3 { margin-bottom: 7px; }
+.footer-addr { margin: 0; font-size: 0.88rem; line-height: 1.5; }
+.footer-note { display: none; }
+.footer-bottom {
+  padding-block: 12px 0;
+  gap: 4px 18px;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  justify-content: flex-start;
+}
+.footer-bottom p { line-height: 1.5; margin: 0; }
+
+@media (max-width: 860px) {
+  .site-footer { padding-top: 28px; padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .footer-top { gap: 14px; }
+  .footer-brand img { height: 26px; margin-bottom: 7px; }
+  .footer-wordmark { white-space: nowrap; font-size: 0.74rem; text-align: center; letter-spacing: 0; }
+  .footer-contact-list { gap: 5px; }
+  .footer-contact-list li { justify-content: center; font-size: 0.86rem; }
+  .footer-cols { padding-block: 2px; }
+  .footer-acc { padding-block: 11px; }
+  .footer-place { padding-block: 12px 2px; }
+  .footer-bottom { padding-block: 10px 0; }
+}
+
+/* dark mode: a 1px gold hairline wherever two dark bands meet */
+html[data-theme="dark"] main > section + section,
+html[data-theme="dark"] main > .section + .section,
+html[data-theme="dark"] main > section + .section,
+html[data-theme="dark"] main > .section + section {
+  border-top: 1px solid rgba(194, 161, 94, 0.22);
+}
+
+/* v25b — the footer links carry their own rhythm, not a tap pad */
+.footer-list a { padding-block: 0; }
+.footer-cols { padding-block: clamp(14px, 1.8vw, 20px); }
+
+@media (min-width: 861px) {
+  .footer-cols { padding-block: clamp(14px, 1.8vw, 20px); }
+}
+@media (max-width: 860px) {
+  .footer-cols { padding-block: 2px; }
+}
+
+/* v25c — one copyright line at every width */
+.copy-short { display: none; }
+@media (max-width: 860px) {
+  .copy-full { display: none; }
+  .copy-short { display: inline; }
+  .footer-bottom p { font-size: 0.74rem; white-space: nowrap; }
+}
+
+/* v25d — the wordmark wins over the generic brand paragraph size */
+.footer-brand p.footer-wordmark { font-size: 0.92rem; color: var(--white); }
+@media (max-width: 860px) {
+  .footer-brand p.footer-wordmark { font-size: 0.72rem; white-space: nowrap; }
+}
+
+/* ==========================================================================
+   v26 — one line-height scale: 1.8 long-form · 1.65 leads · 1.6 short · 1.4 links
+   ========================================================================== */
+html[dir] body { line-height: 1.6; }
+
+/* 1.8 — long-form reading */
+.prose p, .prose li,
+.enc-card p, .enc-card li, .enc-topics li,
+.lit-card p, .adv-card p, .bullet-list li,
+.svc-lead, .quote-text, .founder-cv p, .cv-timeline li,
+.doctor-bio, .law-def { line-height: 1.8; }
+
+/* 1.65 — intros and leads */
+.section-lead, .hero .lead, .hero p.lead,
+.split-text > p, .split-text li,
+.muted-note, .form-note, .map-fallback p { line-height: 1.65; }
+
+/* 1.6 — cards, footer, short lines */
+.card p, .svc-card p, .pillar p, .step p, .step-list .step p,
+.site-footer, .footer-addr, .footer-wordmark, .footer-contact-list li,
+.footer-bottom, .footer-bottom p, .contact-list, .meta-item, .info-block p,
+.client-list li, .bubble, .stat-sub { line-height: 1.6; }
+
+/* 1.4 — links, buttons, sub-headings */
+a, .btn, .text-link, .footer-list a, .footer-list li,
+.primary-nav a, .tab, .footer-acc > summary, .eyebrow,
+h3, h4, .site-footer h3, .footer-btn-label, .footer-btn-val { line-height: 1.4; }
+
+/* the long service lead keeps the reading step inside a card */
+p.svc-lead, .card p.svc-lead, .adv-card p.svc-lead { line-height: 1.8; }
+
+/* ==========================================================================
+   v27 — navy is for the hero, the message, the CTA and the footer.
+   Everything that is read sits on a light ground, separated by a hairline.
+   ========================================================================== */
+html[data-theme="light"] main > section.clients-strip { background: var(--white); background-image: none; }
+
+/* a hairline wherever two light bands meet, so they read as two sections */
+html[data-theme="light"] main > section + section,
+html[data-theme="light"] main > .section + .section,
+html[data-theme="light"] main > section + .section,
+html[data-theme="light"] main > .section + section {
+  border-top: 1px solid rgba(15, 25, 37, 0.1);
+}
+html[data-theme="light"] main > section.section-navy,
+html[data-theme="light"] main > section.quote-block,
+html[data-theme="light"] main > section.cta-band { border-top-color: rgba(194, 161, 94, 0.55); }
+
+/* white type on the navy bands, whatever sits inside them */
+html[data-theme="light"] main > section.section-navy h2,
+html[data-theme="light"] main > section.section-navy h3,
+html[data-theme="light"] main > section.quote-block h2,
+html[data-theme="light"] main > section.cta-band h2 { color: var(--white); }
+html[data-theme="light"] main > section.section-navy .eyebrow,
+html[data-theme="light"] main > section.quote-block .eyebrow,
+html[data-theme="light"] main > section.cta-band .eyebrow { color: var(--gold-soft); }
+html[data-theme="light"] main > section.section-navy .eyebrow::before,
+html[data-theme="light"] main > section.quote-block .eyebrow::before,
+html[data-theme="light"] main > section.cta-band .eyebrow::before { background: var(--gold-soft); }
+
+/* dark mode: the reading bands become the surface, the navy bands stay navy */
+html[data-theme="dark"] main > section.section,
+html[data-theme="dark"] main > section.section-muted,
+html[data-theme="dark"] main > section.section-surface,
+html[data-theme="dark"] main > section.doctor,
+html[data-theme="dark"] main > section.founder-band,
+html[data-theme="dark"] main > section.clients-strip { background: var(--surface); background-image: none; }
+html[data-theme="dark"] main > section.section-navy,
+html[data-theme="dark"] main > section.quote-block,
+html[data-theme="dark"] main > section.cta-band { background: var(--navy); background-image: none; }
