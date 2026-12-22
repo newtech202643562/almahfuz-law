@@ -1231,7 +1231,7 @@ svg.ic, svg.ic-sm, .ic, .ic-sm { flex: 0 0 auto; }
   --pink: var(--white);
   --pink-wash: var(--off-white);
   --paper: var(--white);
-  --cream: var(--white);
+  --cream: var(--off-white);
   --muted: var(--off-white);
   --line: var(--white);
   --ink: var(--navy);
@@ -3005,8 +3005,8 @@ main > section { padding-block: clamp(56px, 7vw, 96px); }
 main > .hero { padding-block: 0; }
 main > .cta-band { padding-block: clamp(48px, 6vw, 84px); }
 main > section + section { border-top: 1px solid var(--line); }
-main > section.section { background: var(--off-white); }
-main > section.section-muted { background: var(--white); }
+main > section.section { background: var(--white); }
+main > section.section-muted { background: var(--off-white); }
 main > section.section-navy { background: var(--navy); }
 html[data-theme="dark"] main > section.section { background: var(--navy); }
 html[data-theme="dark"] main > section.section-muted { background: var(--surface); }
@@ -3020,8 +3020,8 @@ main > section.section-muted .step { border-color: rgba(15, 25, 37, 0.16); }
 
 /* the artwork is dimmed at the source, not covered by a pale layer */
 .hero-home .hero-bg { animation: none; opacity: 0.42; }
-main > section.section.doctor { background: var(--white); }
-html[data-theme="dark"] main > section.section.doctor { background: var(--surface); }
+main > section.section.doctor { background: var(--off-white); }
+html[data-theme="dark"] main > section.section.doctor { background: var(--navy); }
 main > section.quote-block { background: var(--navy); }
 main > section.quote-block .doctor-quote p,
 main > section.quote-block .doctor-quote cite { color: var(--white); }
@@ -3034,3 +3034,12 @@ main > section.quote-block .doctor-quote cite { color: var(--white); }
 .theme-toggle, .nav-toggle { width: 44px; height: 44px; }
 .demo-link { padding-block: 8px; display: inline-block; }
 .footer-list a, .contact-list a { display: inline-block; padding-block: 6px; }
+
+/* dark: every other band steps to the surface navy so no two neighbours match */
+html[data-theme="dark"] main > section.section:not(.section-navy):nth-of-type(odd) { background: var(--navy); }
+html[data-theme="dark"] main > section.section:not(.section-navy):nth-of-type(even) { background: var(--surface); }
+html[data-theme="dark"] main > section.cta-band { background: var(--navy); }
+
+/* the last two dark bands take the surface navy so nothing repeats */
+html[data-theme="dark"] main > section.section-navy { background: var(--navy); }
+html[data-theme="dark"] main > section.cta-band { background: var(--surface); }

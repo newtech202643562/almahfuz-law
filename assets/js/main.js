@@ -257,20 +257,20 @@
   function validate(form) {
     form.querySelectorAll("[aria-invalid]").forEach(function (el) {
       el.removeAttribute("aria-invalid");
+      el.removeAttribute("aria-describedby");
     });
     var bad = [];
+    var mark = function (el) {
+      el.setAttribute("aria-invalid", "true");
+      if (document.getElementById("form-error")) el.setAttribute("aria-describedby", "form-error");
+      bad.push(el);
+    };
     ["name", "message"].forEach(function (n) {
       var el = form.querySelector('[name="' + n + '"]');
-      if (el && !el.value.trim()) {
-        el.setAttribute("aria-invalid", "true");
-        bad.push(el);
-      }
+      if (el && !el.value.trim()) mark(el);
     });
     var email = form.querySelector('[name="email"]');
-    if (email && email.value.trim() && !EMAIL_RE.test(email.value.trim())) {
-      email.setAttribute("aria-invalid", "true");
-      bad.push(email);
-    }
+    if (email && email.value.trim() && !EMAIL_RE.test(email.value.trim())) mark(email);
     var err = form.querySelector("#form-error");
     var ok = document.getElementById("form-ok");
     if (bad.length) {
