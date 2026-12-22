@@ -3402,3 +3402,55 @@ html[data-theme="dark"] main > section.clients-strip { background: var(--surface
 html[data-theme="dark"] main > section.section-navy,
 html[data-theme="dark"] main > section.quote-block,
 html[data-theme="dark"] main > section.cta-band { background: var(--navy); background-image: none; }
+
+/* ==========================================================================
+   v28 — footer type at the client's pixel scale, tighter rhythm
+   ========================================================================== */
+.site-footer { font-size: 13px; line-height: 1.35; }
+html[dir] .site-footer h3,
+html[dir] .footer-acc > summary {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 4px;
+  letter-spacing: 0;
+}
+.footer-list { margin: 0; padding: 0; }
+.footer-list li { margin-bottom: 4px; line-height: 1.3; }
+.footer-list li:last-child { margin-bottom: 0; }
+.footer-list a { font-size: 13px; line-height: 1.3; padding-block: 0; }
+.footer-addr, .footer-note { font-size: 13px; line-height: 1.35; }
+.footer-note { display: block; color: rgba(255, 255, 255, 0.5); margin: 6px 0 0; max-width: none; }
+.footer-contact-list li, .footer-contact-list a { font-size: 13px; line-height: 1.35; }
+.footer-contact-list .ic, .footer-addr .ic { font-size: 14px; width: 14px; height: 14px; min-width: 14px; }
+.footer-bottom p { font-size: 11.5px; line-height: 1.35; }
+.footer-wordmark { font-size: 0.92rem; }
+.footer-cols { grid-template-columns: 1fr 1fr 1.4fr; gap: clamp(20px, 3vw, 44px); }
+@media (max-width: 860px) {
+  .footer-cols { grid-template-columns: 1fr; gap: 0; }
+  .footer-contact-list li, .footer-contact-list a { font-size: 13px; }
+  .footer-bottom p { font-size: 11.5px; }
+}
+
+/* line icons stay line icons in both themes */
+.ic, .ic path, .ic circle, .ic rect, .ic line, .ic polyline, .ic polygon { fill: none; }
+.ic { stroke: currentColor; }
+html[data-theme="dark"] .ic,
+html[data-theme="dark"] .ic path,
+html[data-theme="dark"] .ic circle,
+html[data-theme="dark"] .ic rect { fill: none; stroke: currentColor; }
+
+/* the step number is a quiet marker, not a white chip */
+.step::before { background: var(--white); color: var(--navy); }
+html[data-theme="dark"] .step::before { background: var(--surface); color: var(--gold); }
+
+/* the hero photo never pushes the page sideways */
+main > section.hero { overflow: hidden; }
+.hero-bg { max-width: 100%; }
+
+/* no sideways scroll on a 320px screen: the header row gives a little */
+@media (max-width: 400px) {
+  .header-inner { gap: 6px; }
+  .header-actions { gap: 6px; }
+  .site-header .container { padding-inline: 12px; }
+}
