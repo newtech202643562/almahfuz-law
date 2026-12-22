@@ -257,6 +257,23 @@ html[lang="en"] .btn-sm { font-size: 12px; }
 }
 .text-link:hover { color: var(--gold-600); }
 .text-link.light { color: #ffffff; }
+/* the rule leaves to one side and a fresh one arrives from the other */
+.text-link::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--ui-time) var(--ui-ease) 120ms;
+}
+html[dir="rtl"] .text-link::before { transform-origin: right center; }
+.text-link:hover::before,
+.text-link:focus-visible::before,
+.text-link:active::before { transform: scaleX(1); }
+
 
 /* ----------------------------------------------------------------- hero */
 .hero { position: relative; background: var(--navy); color: #ffffff; overflow: hidden; }
@@ -2285,3 +2302,376 @@ html[data-theme="dark"] .footer-place p,
 html[data-theme="dark"] .info-block p,
 html[data-theme="dark"] .doctor-quote p { color: var(--ink-soft); }
 html[data-theme="dark"] .doctor-quote p { color: #FFFFFF; }
+
+/* ==========================================================================
+   v27 — one interaction language, gold only
+   gold is the only colour of movement; red is retired from every control.
+   ========================================================================== */
+:root {
+  --gold-text: #836428;            /* small gold type on light: 5.5:1 on white, 5.0:1 on cream */
+  --ui-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ui-time: 300ms;
+  --ui-shadow: 0 10px 26px rgba(6, 18, 30, 0.14);
+  --ui-shadow-dark: 0 10px 26px rgba(0, 0, 0, 0.45);
+  --red: #C2A15E;
+  --red-700: #A98A4C;
+  --pink: #C2A15E;
+  --pink-wash: rgba(194, 161, 94, 0.14);
+}
+
+/* ---- small gold type on light grounds, gold-soft on dark ---- */
+.eyebrow, .partners-label, .meta-label { color: var(--gold-text); }
+.doctor-role, .cv-year, .svc-num { color: var(--gold-text); }
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .doctor-role,
+html[data-theme="dark"] .cv-year,
+html[data-theme="dark"] .svc-num,
+html[data-theme="dark"] .meta-label { color: var(--gold-soft); }
+
+/* ---- buttons: a single sweep fill, a 2px drop, one soft shadow ---- */
+.btn {
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  background-position: right center;
+  transition: background-size var(--ui-time) var(--ui-ease),
+              color 120ms var(--ui-ease) 190ms,
+              border-color var(--ui-time) var(--ui-ease),
+              transform var(--ui-time) var(--ui-ease),
+              box-shadow var(--ui-time) var(--ui-ease);
+}
+html[dir="rtl"] .btn { background-position: left center; }
+.btn-gold {
+  --btn-fill: var(--navy);
+  --btn-hover-color: var(--gold);
+  --btn-base: var(--gold);
+  --btn-image: linear-gradient(var(--navy), var(--navy));
+}
+.btn-outline,
+.btn-ghost {
+  --btn-fill: var(--gold);
+  --btn-hover-color: var(--navy);
+  --btn-base: transparent;
+  --btn-image: linear-gradient(var(--gold), var(--gold));
+}
+.btn-navy,
+.btn-primary {
+  --btn-fill: var(--gold);
+  --btn-hover-color: var(--navy);
+  --btn-base: var(--navy);
+  --btn-image: linear-gradient(var(--gold), var(--gold));
+  background-color: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+.footer-btn-gold {
+  --btn-fill: var(--navy);
+  --btn-hover-color: var(--gold);
+  --btn-base: var(--gold);
+  --btn-image: linear-gradient(var(--navy), var(--navy));
+}
+
+.btn:hover,
+.btn:focus-visible,
+.btn:active {
+  color: var(--btn-hover-color, var(--navy));
+  border-color: var(--btn-fill, var(--gold));
+  background-size: 100% 100%;
+  transform: translateY(2px);
+  box-shadow: var(--ui-shadow);
+}
+html[data-theme="dark"] .btn:hover,
+html[data-theme="dark"] .btn:focus-visible,
+html[data-theme="dark"] .btn:active { box-shadow: var(--ui-shadow-dark); }
+html[data-theme="dark"] .btn-gold:hover,
+html[data-theme="dark"] .btn-gold:focus-visible,
+html[data-theme="dark"] .btn-gold:active { color: var(--gold); }
+
+/* ---- text links: the gold rule slides under the word, colour stays put ---- */
+.text-link {
+  position: relative;
+  border-bottom: 0;
+  padding-bottom: 4px;
+  color: var(--ink);
+  transition: color var(--ui-time) var(--ui-ease);
+}
+.text-link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: rgba(194, 161, 94, 0.42);
+}
+.text-link::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--ui-time) var(--ui-ease);
+}
+html[dir="rtl"] .text-link::before { transform-origin: right center; }
+.text-link:hover,
+.text-link:focus-visible,
+.text-link:active { color: var(--ink); }
+.text-link:hover::before,
+.text-link:focus-visible::before,
+.text-link:active::before { transform: scaleX(1); }
+.text-link.light::after { background: rgba(220, 199, 154, 0.45); }
+.text-link.light::before { background: var(--gold-soft); }
+.text-link.light { color: #ffffff; }
+.text-link.light:hover, .text-link.light:active { color: #ffffff; }
+html[data-theme="dark"] body .text-link:not(.light),
+html[data-theme="dark"] body .text-link:not(.light):hover,
+html[data-theme="dark"] body .text-link:not(.light):active { color: var(--ink); }
+
+/* ---- cards: a gold edge that lights up, a 2px rise, one soft shadow ---- */
+.card, .svc-card, .enc-card, .toc-list a, .chip, .client-grid li, .stats, .contact-form-wrap, .step {
+  transition: transform var(--ui-time) var(--ui-ease),
+              box-shadow var(--ui-time) var(--ui-ease),
+              border-color var(--ui-time) var(--ui-ease);
+}
+.card:hover, .card:focus-within, .card:active,
+.svc-card:hover, .svc-card:focus-visible, .svc-card:active,
+.enc-card:hover, .enc-card:active,
+.client-grid li:hover, .client-grid li:active {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  box-shadow: var(--ui-shadow), 0 0 0 1px rgba(194, 161, 94, 0.45), 0 0 22px rgba(194, 161, 94, 0.16);
+}
+html[data-theme="dark"] .card:hover,
+html[data-theme="dark"] .svc-card:hover,
+html[data-theme="dark"] .svc-card:focus-visible,
+html[data-theme="dark"] .svc-card:active,
+html[data-theme="dark"] .enc-card:hover {
+  border-color: var(--gold-soft);
+  box-shadow: var(--ui-shadow-dark), 0 0 0 1px rgba(220, 199, 154, 0.5), 0 0 22px rgba(220, 199, 154, 0.18);
+}
+
+/* ---- fields: one gold state for hover, focus and touch ---- */
+.field input, .field textarea, .field select {
+  transition: border-color var(--ui-time) var(--ui-ease),
+              box-shadow var(--ui-time) var(--ui-ease),
+              background var(--ui-time) var(--ui-ease);
+}
+.field input:hover, .field textarea:hover, .field select:hover,
+.field input:focus, .field textarea:focus, .field select:focus,
+.field input:active, .field textarea:active {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(194, 161, 94, 0.18);
+  outline: none;
+}
+
+/* ---- chips, tags, toc: the same gold edge, no colour jump ---- */
+.chip:hover, .chip:active, .chip:focus-visible,
+.tag-list a:hover, .tag-list a:active,
+.toc-list a:hover, .toc-list a:active {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+html[data-theme="dark"] .chip:hover, html[data-theme="dark"] .chip:active,
+html[data-theme="dark"] .tag-list a:hover, html[data-theme="dark"] .toc-list a:hover { color: var(--ink); }
+
+/* ---- header, tabbar and footer controls: gold only ---- */
+.primary-nav a:hover, .primary-nav a:active, .primary-nav a[aria-current="page"] { color: var(--gold); }
+.lang-switch:hover, .lang-switch:active { border-color: var(--gold); color: var(--gold); }
+.tab { transition: color var(--ui-time) var(--ui-ease); }
+.tab:hover, .tab:active, .tab[aria-current="page"] { color: var(--gold); }
+.footer-list a, .contact-list a { transition: color var(--ui-time) var(--ui-ease); }
+.footer-list a:hover, .footer-list a:active, .contact-list a:hover, .contact-list a:active { color: var(--gold); }
+.map-link { color: var(--gold-text); }
+.map-link:hover, .map-link:active { color: var(--gold); }
+html[data-theme="dark"] .map-link,
+html[data-theme="dark"] .map-link:hover,
+html[data-theme="dark"] .map-link:active { color: var(--gold-soft); }
+
+/* ---- icon buttons and the assistant ---- */
+.icon-btn, .theme-toggle, .menu-toggle, .assistant-mark {
+  transition: color var(--ui-time) var(--ui-ease), border-color var(--ui-time) var(--ui-ease), background var(--ui-time) var(--ui-ease);
+}
+.icon-btn:hover, .icon-btn:active, .theme-toggle:hover, .theme-toggle:active,
+.menu-toggle:hover, .menu-toggle:active { color: var(--gold); border-color: var(--gold); }
+
+/* ---- nothing turns red on the way ---- */
+html.theme-red .tag-list a:hover, html.theme-red .toc-list a:hover { border-color: var(--gold); color: var(--ink); }
+html.theme-red .section:not(.section-navy) .btn-outline:hover { border-color: var(--gold); color: var(--navy); background: transparent; }
+.form-error { color: #8E1B1B; }
+html[data-theme="dark"] .form-error { color: #E8A9A9; }
+
+/* ==========================================================================
+   v27b — the sweep owns the fill.
+   Older rules still painted a flat hover background (the retired red), which
+   wiped the sweep and left gold-on-gold. These declarations retire them.
+   ========================================================================== */
+html body .btn,
+html body .footer-btn-gold {
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 0% 100%;
+  background-color: var(--btn-base, transparent) !important;
+  background-image: var(--btn-image, none) !important;
+}
+html[dir="rtl"] body .btn,
+html[dir="rtl"] body .footer-btn-gold { background-position: left center; }
+
+html body .btn:hover,
+html body .btn:focus-visible,
+html body .btn:active,
+html body .footer-btn-gold:hover,
+html body .footer-btn-gold:focus-visible,
+html body .footer-btn-gold:active {
+  background-image: var(--btn-image, none) !important;
+  background-color: var(--btn-base, transparent) !important;
+  background-size: 100% 100% !important;
+  color: var(--btn-hover-color, var(--navy)) !important;
+  border-color: var(--btn-fill, var(--gold)) !important;
+  transform: translateY(2px);
+  box-shadow: var(--ui-shadow);
+}
+html[data-theme="dark"] body .btn:hover,
+html[data-theme="dark"] body .btn:focus-visible,
+html[data-theme="dark"] body .btn:active,
+html[data-theme="dark"] body .footer-btn-gold:hover,
+html[data-theme="dark"] body .footer-btn-gold:focus-visible,
+html[data-theme="dark"] body .footer-btn-gold:active { box-shadow: var(--ui-shadow-dark); }
+
+/* the icon travels with the label */
+html body .btn:hover .ic,
+html body .btn:hover svg,
+html body .btn:focus-visible .ic,
+html body .btn:focus-visible svg,
+html body .btn:active .ic,
+html body .btn:active svg { color: var(--btn-hover-color, var(--navy)) !important; }
+
+html body .footer-btn-gold:hover .ic,
+html body .footer-btn-gold:hover svg,
+html body .footer-btn-gold:hover .footer-btn-label,
+html body .footer-btn-gold:hover .footer-btn-val,
+html body .footer-btn-gold:focus-visible .ic,
+html body .footer-btn-gold:focus-visible svg,
+html body .footer-btn-gold:focus-visible .footer-btn-label,
+html body .footer-btn-gold:focus-visible .footer-btn-val,
+html body .footer-btn-gold:active .ic,
+html body .footer-btn-gold:active svg,
+html body .footer-btn-gold:active .footer-btn-label,
+html body .footer-btn-gold:active .footer-btn-val { color: var(--gold) !important; }
+
+/* ==========================================================================
+   v28 — palette hygiene: no stray purples, no cool grey washes.
+   Every neutral below is the identity's own: paper #FFFFFF / #F4F5F7,
+   linework a tint of the navy, dark grounds #06121E and #132237.
+   ========================================================================== */
+:root {
+  --paper: #FFFFFF;
+  --paper-2: #F4F5F7;
+  --cream: #F4F5F7;
+  --muted: #F4F5F7;
+  --pink-wash: #F4F5F7;
+  --line: rgba(15, 25, 37, 0.12);
+  --line-2: rgba(15, 25, 37, 0.07);
+  --ink-soft: #5A6473;
+  --ink-2: #5A6473;
+}
+.section-muted { background: #F4F5F7; }
+.map-wrap { background: #F4F5F7; }
+.field ::placeholder { color: rgba(15, 25, 37, 0.42); }
+.field input:disabled, .field textarea:disabled { background: #F4F5F7; }
+.field input:user-valid, .field textarea:user-valid { border-color: rgba(15, 25, 37, 0.22); }
+
+html[data-theme="dark"] {
+  --line: rgba(220, 199, 154, 0.18);
+  --line-2: rgba(220, 199, 154, 0.1);
+  --ink-soft: #C3CBD8;
+  --ink-2: #C3CBD8;
+  --muted: #0B1421;
+  --cream: #132237;
+}
+html[data-theme="dark"] .stats,
+html[data-theme="dark"] .map-wrap,
+html[data-theme="dark"] .bubble-note,
+html[data-theme="dark"] .chip:hover,
+html[data-theme="dark"] .chip:active { background: #132237; border-color: rgba(220, 199, 154, 0.2); }
+html[data-theme="dark"] .demo-bar,
+html[data-theme="dark"] .site-footer,
+html[data-theme="dark"] .tabbar { background: #06121E; }
+html[data-theme="dark"] .field input,
+html[data-theme="dark"] .field textarea {
+  background: #132237;
+  border-color: rgba(220, 199, 154, 0.22);
+}
+html[data-theme="dark"] .field input:hover,
+html[data-theme="dark"] .field textarea:hover,
+html[data-theme="dark"] .field input:focus,
+html[data-theme="dark"] .field textarea:focus,
+html[data-theme="dark"] .field input:active,
+html[data-theme="dark"] .field textarea:active {
+  border-color: var(--gold-soft);
+  box-shadow: 0 0 0 3px rgba(220, 199, 154, 0.16);
+}
+html[data-theme="dark"] .field ::placeholder { color: rgba(242, 244, 247, 0.42); }
+html[data-theme="dark"] .doctor-ph { background: radial-gradient(circle at 50% 30%, #132237 0%, var(--navy) 70%); }
+html[data-theme="dark"] .text-link:hover { color: var(--ink); border-bottom-color: transparent; }
+html[data-theme="dark"] .section-muted { background: #0B1421; }
+/* dark grounds: every line of copy sits light on the navy */
+html[data-theme="dark"] .partners-label { color: var(--gold-soft); }
+html[data-theme="dark"] .info-block p,
+html[data-theme="dark"] .info-block p span,
+html[data-theme="dark"] .map-wrap p,
+html[data-theme="dark"] .map-wrap p span,
+html[data-theme="dark"] .map-card p { color: var(--ink-soft); }
+/* small gold type: the darker gold on every light ground, gold-soft on navy */
+html body .eyebrow,
+html body .partners-label,
+html body .meta-label,
+html body .doctor-role,
+html body .cv-year,
+html body .svc-num { color: var(--gold-text); }
+html body .section-navy .eyebrow,
+html body .section-navy .partners-label,
+html body .hero .eyebrow,
+html body .site-footer .partners-label,
+html body .site-footer .eyebrow { color: var(--gold-soft); }
+html[data-theme="dark"] body .eyebrow,
+html[data-theme="dark"] body .partners-label,
+html[data-theme="dark"] body .meta-label,
+html[data-theme="dark"] body .doctor-role,
+html[data-theme="dark"] body .cv-year,
+html[data-theme="dark"] body .svc-num { color: var(--gold-soft); }
+
+/* the assistant label is navy on gold, never white on gold */
+html body .assistant-fab,
+html body .assistant-fab .fab-label,
+html body .assistant-fab .ic,
+html body .assistant-fab svg { color: var(--navy); }
+html[data-theme="dark"] body .assistant-fab,
+html[data-theme="dark"] body .assistant-fab .fab-label,
+html[data-theme="dark"] body .assistant-fab .ic,
+html[data-theme="dark"] body .assistant-fab svg { color: #06121E; }
+/* the eyebrow dash: darker gold on light bands, gold-soft on navy bands */
+html.theme-red .section:not(.section-navy) .eyebrow { color: var(--gold-text); }
+html.theme-red .section:not(.section-navy) .eyebrow::before { background: var(--gold-text); }
+html body .partners .partners-label,
+html body .partners .eyebrow { color: var(--gold-soft); }
+
+/* tabbar labels take the page ink, never a leftover white */
+html body .tab { color: var(--ink); }
+html body .tab span, html body .tab .ic, html body .tab svg { color: inherit; }
+html[data-theme="dark"] body .tab { color: rgba(242, 244, 247, 0.75); }
+html body .tab:hover,
+html body .tab:active,
+html body .tab[aria-current="page"] { color: var(--gold); }
+/* the tabbar is a navy bar in both themes; its labels are light, its
+   current item is gold */
+html body .tabbar {
+  background: #0F1925;
+  border-top: 1px solid rgba(220, 199, 154, 0.22);
+}
+html[data-theme="dark"] body .tabbar { background: #06121E; }
+html body .tab { color: rgba(242, 244, 247, 0.74); }
+html body .tab:hover,
+html body .tab:active,
+html body .tab[aria-current="page"] { color: var(--gold); }
