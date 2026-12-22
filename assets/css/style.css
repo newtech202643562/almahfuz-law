@@ -1110,7 +1110,6 @@ svg.ic, svg.ic-sm, .ic, .ic-sm { flex: 0 0 auto; }
     background: linear-gradient(to top, rgba(15, 25, 37, 0.97) 8%, rgba(15, 25, 37, 0.86) 58%, rgba(15, 25, 37, 0.62) 100%);
   }
 }
-.quote-block { background: linear-gradient(140deg, var(--red-700) 0%, var(--red) 62%, var(--navy) 100%); }
 .quote-block .eyebrow { color: var(--white); }
 .quote-block .eyebrow::before { background: var(--white); }
 .quote-by { color: rgba(255, 255, 255, 0.88); }
@@ -1259,7 +1258,6 @@ svg.ic, svg.ic-sm, .ic, .ic-sm { flex: 0 0 auto; }
   background: linear-gradient(115deg, var(--navy-900) 0%, var(--navy) 52%, var(--navy) 100%);
   border-top-color: rgba(244, 245, 247, 0.4);
 }
-.quote-block { background: linear-gradient(140deg, var(--navy) 0%, var(--red) 60%, var(--navy) 100%); }
 .quote-by { color: var(--white); }
 .hero::after {
   background: linear-gradient(to top, rgba(15, 25, 37, 0.97) 5%, rgba(15, 25, 37, 0.86) 46%, rgba(15, 25, 37, 0.72) 100%);
@@ -2112,7 +2110,6 @@ html[data-theme="dark"] .assistant-log { background: var(--navy); }
   .hero::after { background: linear-gradient(to top, rgba(15, 25, 37, 0.97) 7%, rgba(15, 25, 37, 0.9) 52%, rgba(15, 25, 37, 0.8) 100%); }
 }
 .split-media::after { background: linear-gradient(150deg, rgba(15, 25, 37, 0.55), rgba(15, 25, 37, 0.38)); }
-.quote-block { background: linear-gradient(140deg, var(--navy) 0%, var(--navy) 58%, var(--navy) 100%); }
 
 /* the assistant is a utility, not the loudest thing on the page */
 .assistant-fab { background: var(--gold); color: var(--navy-900); }
@@ -4135,3 +4132,50 @@ html[data-theme="dark"] .enc-card { border-top-color: rgba(255, 255, 255, 0.16);
 html.theme-red .cv-timeline { border-inline-start-color: rgba(15, 25, 37, 0.16); }
 html.theme-red .cv-timeline li::before { background: var(--slate); }
 html.theme-red .doctor-quote { border-inline-start-color: rgba(15, 25, 37, 0.16); }
+
+/* ==========================================================================
+   v43 — the dark bands stay dark in both themes, and gold text on a light
+   ground uses the darker gold. Measured, not guessed.
+   ========================================================================== */
+:root { --gold-text: #6E531B; }
+
+html[data-theme="light"] main > section.section:not(.quote-block):not(.cta-band):not(.section-navy):not(.section-surface),
+html[data-theme="light"] main > section.founder-band,
+html[data-theme="light"] main > section.section.doctor { background: var(--off-white); }
+
+html[data-theme="light"] main > section.quote-block,
+html[data-theme="light"] main > section.cta-band,
+html[data-theme="light"] main > section.section-navy,
+html[data-theme="dark"] main > section.quote-block,
+html[data-theme="dark"] main > section.cta-band,
+html[data-theme="dark"] main > section.section-navy {
+  background: var(--navy);
+  background-image: none;
+  color: var(--white);
+}
+html[data-theme="light"] main > section.quote-block .quote-text,
+html[data-theme="light"] main > section.cta-band h2,
+html[data-theme="light"] main > section.cta-band p,
+html[data-theme="light"] main > section.section-navy h2,
+html[data-theme="light"] main > section.section-navy p,
+html[data-theme="dark"] main > section.quote-block .quote-text,
+html[data-theme="dark"] main > section.cta-band h2,
+html[data-theme="dark"] main > section.cta-band p { color: var(--white); }
+html[data-theme="light"] main > section.quote-block .quote-by,
+html[data-theme="light"] main > section.cta-band .eyebrow,
+html[data-theme="light"] main > section.quote-block .eyebrow,
+html[data-theme="light"] main > section.section-navy .eyebrow,
+html[data-theme="dark"] main > section.quote-block .quote-by,
+html[data-theme="dark"] main > section.cta-band .eyebrow,
+html[data-theme="dark"] main > section.quote-block .eyebrow { color: var(--gold-soft); }
+html[data-theme="light"] main > section.quote-block .eyebrow::before,
+html[data-theme="light"] main > section.cta-band .eyebrow::before,
+html[data-theme="dark"] main > section.quote-block .eyebrow::before,
+html[data-theme="dark"] main > section.cta-band .eyebrow::before { background: var(--gold-soft); }
+
+html[data-theme="light"] main > section.section:not(.quote-block):not(.cta-band):not(.section-navy) .eyebrow,
+html[data-theme="light"] main > section.founder-band .eyebrow,
+html[data-theme="light"] .legal-page .eyebrow { color: var(--gold-text); }
+html[data-theme="light"] main > section.section:not(.quote-block):not(.cta-band):not(.section-navy) .eyebrow::before,
+html[data-theme="light"] main > section.founder-band .eyebrow::before,
+html[data-theme="light"] .legal-page .eyebrow::before { background: var(--gold-text); }
