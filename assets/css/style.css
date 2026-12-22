@@ -3090,10 +3090,15 @@ html[lang="en"] body, html[lang="en"] button, html[lang="en"] input,
 html[lang="en"] select, html[lang="en"] textarea { font-family: var(--font-en); }
 body { font-size: var(--body); line-height: 1.8; }
 h1, .hero h1 { font-size: var(--h1); line-height: 1.25; }
-h2, .section-head h2, .hero .lead { font-size: var(--h2); }
-h3, .card h3, .svc-card h3, .enc-card h3 { font-size: var(--h3); }
+h2, .section-head h2 { font-size: var(--h2); }
+h3, .card h3, .svc-card h3, .enc-card h3, .step h3, .lit-card h3 { font-size: var(--h3); }
 .container { max-width: 1220px; }
 .hero h1 { letter-spacing: 0; }
+
+/* the hero lead is body copy, never a heading: it keeps its own measure */
+.hero .lead,
+.hero p.lead { font-size: clamp(1.06rem, 0.9rem + 0.35vw, 1.22rem); line-height: 1.9; font-weight: 400; max-width: 58ch; }
+.hero-inner-page .lead { font-size: clamp(1.02rem, 0.9rem + 0.3vw, 1.15rem); }
 
 /* ==========================================================================
    v37 - English runs on Inter, and gold is a line, not a frame
