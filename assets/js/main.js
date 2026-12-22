@@ -367,7 +367,7 @@
   function apply(theme) {
     root.setAttribute("data-theme", theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#06121E" : "#0F1925");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#0F1925" : "#0F1925");
     var btn = document.querySelector("[data-theme-toggle]");
     if (btn) label(btn, theme === "dark");
   }
