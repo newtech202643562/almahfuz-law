@@ -3678,3 +3678,20 @@ main > section.hero .hero-bg { transform: none; width: 100%; height: 100%; }
 /* the client list uses the whole width */
 .client-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 40px; }
 @media (max-width: 860px) { .client-list { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   v34 — no decorative gold bar, a centred CTA block, no banner overlap
+   ========================================================================== */
+.quote-rule { display: none; }
+.quote-inner { grid-template-columns: 1fr; }
+
+.cta-inner {
+  width: fit-content;
+  max-width: min(900px, 100%);
+  margin-inline: auto;
+  justify-items: start;
+}
+
+body:has(.install-chip.is-visible) {
+  padding-bottom: calc(74px + 76px + env(safe-area-inset-bottom, 0px));
+}
