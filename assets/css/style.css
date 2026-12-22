@@ -3715,3 +3715,76 @@ main > section.founder-band, main > section.section.doctor { overflow: clip; }
 /* override the older 96px anchor offset: fixed demo bar + sticky header = 124px */
 html body main [id], html body [id] { scroll-margin-top: 140px; }
 @media (max-width: 860px) { html body main [id], html body [id] { scroll-margin-top: 128px; } }
+
+/* ==========================================================================
+   v35 — one small step up in the reading rhythm
+   1.88 long-form · 1.72 leads · 1.66 cards and short lines · 1.4 links
+   ========================================================================== */
+.prose p, .prose li, .enc-card p, .enc-card li, .enc-topics li,
+.lit-card p, .adv-card p, .bullet-list li, .svc-lead, .quote-text,
+.founder-cv p, .cv-timeline li, .doctor-bio, .law-def,
+p.svc-lead, .card p.svc-lead { line-height: 1.88; }
+
+.hero .lead, .hero p.lead, .section-lead, .split-text > p, .split-text li,
+.muted-note, .form-note, .map-fallback p, .intro p { line-height: 1.72; }
+
+.card p, .svc-card p, .pillar p, .step p, .step-list .step p,
+.site-footer, .footer-addr, .footer-wordmark, .footer-contact-list li,
+.footer-bottom, .footer-bottom p, .contact-list, .meta-item, .info-block p,
+.client-list li, .bubble, .stat-sub, .enc-topics li { line-height: 1.66; }
+
+/* ==========================================================================
+   v36 — the brochure's photo treatment, the portrait's ground, the hero fold
+   ========================================================================== */
+
+/* 1. brochure photos: square, unframed, monochrome — the gold offset frame goes */
+.split-media img {
+  border-radius: 0;
+  filter: grayscale(1) contrast(1.06);
+}
+.split-media::after,
+html[dir="rtl"] .split-media::after { content: none !important; display: none !important; border: 0 !important; }
+
+/* the brochure's white scales badge, straddling the photo's outer corner */
+.split-media.has-badge { overflow: visible; }
+.media-badge {
+  position: absolute;
+  inset-block-end: 44px;
+  inset-inline-end: -30px;
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  background: var(--white);
+  color: var(--navy);
+  border: 1px solid rgba(15, 25, 37, 0.10);
+  box-shadow: 0 10px 24px rgba(15, 25, 37, 0.13);
+  z-index: 2;
+}
+.media-badge .ic { width: 34px; height: 34px; stroke-width: 1.5; }
+html[data-theme="dark"] .media-badge { background: var(--off-white); color: var(--navy); border-color: rgba(194, 161, 94, 0.35); }
+@media (max-width: 1200px) { .media-badge { inset-inline-end: -14px; } }
+@media (max-width: 860px) {
+  .media-badge { inset-block-end: 28px; inset-inline-end: -10px; width: 56px; height: 56px; }
+  .media-badge .ic { width: 27px; height: 27px; }
+}
+
+/* 2. founder portrait: no glow box behind the cut-out, and a soft bottom edge */
+.doctor-photo::before,
+html[data-theme="dark"] .doctor-photo::before {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+.doctor-photo img {
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 84%, rgba(0, 0, 0, 0.7) 93%, rgba(0, 0, 0, 0) 100%) !important;
+  mask-image: linear-gradient(180deg, #000 0%, #000 84%, rgba(0, 0, 0, 0.7) 93%, rgba(0, 0, 0, 0) 100%) !important;
+  filter: drop-shadow(0 10px 16px rgba(15, 25, 37, 0.10));
+}
+
+/* 3. the hero fold: the same total height, carried lower — the CTA clears the FAB */
+@media (min-width: 861px) {
+  .hero-home .hero-content {
+    padding-block: clamp(56px, 7.2vw, 104px) clamp(152px, 17vw, 252px);
+  }
+}
