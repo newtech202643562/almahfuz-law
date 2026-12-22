@@ -3043,3 +3043,13 @@ html[data-theme="dark"] main > section.cta-band { background: var(--navy); }
 /* the last two dark bands take the surface navy so nothing repeats */
 html[data-theme="dark"] main > section.section-navy { background: var(--navy); }
 html[data-theme="dark"] main > section.cta-band { background: var(--surface); }
+
+/* dark: the last three bands step navy / surface / navy so nothing repeats */
+html[data-theme="dark"] main > section.section-navy { background: var(--surface); }
+html[data-theme="dark"] main > section.partners { background: var(--navy); }
+html[data-theme="dark"] main > section.cta-band { background: var(--surface); }
+
+/* dark: parity alone decides the ground, so no two neighbours can match */
+html[data-theme="dark"] main > section:nth-of-type(odd) { background: var(--navy); }
+html[data-theme="dark"] main > section:nth-of-type(even) { background: var(--surface); }
+html[data-theme="dark"] main > section.section-navy { background-image: none; }
