@@ -3454,3 +3454,14 @@ main > section.hero { overflow: hidden; }
   .header-actions { gap: 6px; }
   .site-header .container { padding-inline: 12px; }
 }
+
+/* text on the navy bands, whatever nests inside them */
+main > section.section-navy .section-head .eyebrow,
+main > section.section-navy .eyebrow { color: var(--gold-soft); }
+main > section.section-navy .section-head .eyebrow::before,
+main > section.section-navy .eyebrow::before { background: var(--gold-soft); }
+main > section.section-navy .section-head h2,
+main > section.section-navy .pillar h3 { color: var(--white); }
+main > section.section-navy .pillar p,
+main > section.section-navy .section-lead,
+main > section.section-navy .muted-note { color: rgba(255, 255, 255, 0.82); }
