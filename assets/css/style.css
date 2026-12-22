@@ -3532,3 +3532,16 @@ main > section.quote-block .eyebrow::before { background: var(--gold-soft); }
   .demo-bar .demo-text { display: none; }
   .demo-link { white-space: nowrap; }
 }
+
+/* the last few pixels of horizontal scroll, solved with padding */
+@media (max-width: 340px) {
+  .site-header .container { padding-inline: 8px; }
+  .header-inner, .header-actions { gap: 3px; }
+  .lang-switch { padding-inline: 6px; }
+}
+@media (min-width: 900px) and (max-width: 1120px) {
+  .founder-grid, .doctor-grid, .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+}
+
+/* the hero photo is clipped at the section edge, never at the page edge */
+.hero, main > section.hero { overflow: clip; }
