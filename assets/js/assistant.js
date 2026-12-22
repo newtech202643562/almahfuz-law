@@ -21,6 +21,7 @@
   var fab = document.getElementById("assistant-fab");
   var closeBtn = document.getElementById("assistant-close");
   var inline = !!panel && panel.getAttribute("data-inline") === "true";
+  var lastFocus = null;
   var KB = null;
   var ENDPOINT = (root.dataset.endpoint || "").trim();
   var state = { topic: null, step: 0, answers: [], done: false };
@@ -259,11 +260,14 @@
 
   function open() {
     if (!panel) return;
+    lastFocus = document.activeElement;
     panel.hidden = false;
     root.classList.add("is-open");
     if (fab) fab.setAttribute("aria-expanded", "true");
     if (!log.childElementCount) start();
     log.scrollTop = log.scrollHeight;
+    var first = closeBtn || options.querySelector("button") || log.querySelector("button");
+    if (first && first.focus) first.focus({ preventScroll: true });
   }
 
   function close() {
@@ -272,7 +276,7 @@
     root.classList.remove("is-open");
     if (fab) {
       fab.setAttribute("aria-expanded", "false");
-      fab.focus();
+      (lastFocus && lastFocus.focus ? lastFocus : fab).focus({ preventScroll: true });
     }
   }
 
@@ -281,9 +285,7 @@
     open();
   } else {
     if (fab) {
-      fab.addEventListener("click", function (e) {
-        if (fab.tagName === "A") return;
-        e.preventDefault();
+      fab.addEventListener("click", function () {
         if (panel && panel.hidden) open();
         else close();
       });
@@ -291,6 +293,12 @@
     if (closeBtn) closeBtn.addEventListener("click", close);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && panel && !panel.hidden) close();
+    });
+    /* a click anywhere outside the popup closes it */
+    document.addEventListener("pointerdown", function (e) {
+      if (!panel || panel.hidden) return;
+      if (root.contains(e.target)) return;
+      close();
     });
   }
 

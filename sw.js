@@ -1,5 +1,5 @@
 /* Al Mahfuz demo - offline shell */
-const CACHE = "almahfuz-v3-7d3c340f";
+const CACHE = "almahfuz-v3-1bcc34c0";
 const CORE = [
   "/", "/en/", "/offline/", "/en/offline/",
   "/almahfuz-law/assets/css/style.css", "/almahfuz-law/assets/js/main.js", "/almahfuz-law/assets/js/assistant.js",

@@ -3,42 +3,6 @@
    Palette: deep navy, restrained gold, warm off-white. Arabic-first, RTL.
    ========================================================================== */
 
-@font-face {
-  font-family: Tajawal;
-  src: url("/almahfuz-law/assets/fonts/tajawal-400-ar.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+FB50-FDFF, U+FE70-FEFF;
-}
-@font-face {
-  font-family: Tajawal;
-  src: url("/almahfuz-law/assets/fonts/tajawal-400-latin.woff2") format("woff2");
-  font-weight: 400;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2122, U+2191, U+2193, U+2212;
-}
-@font-face {
-  font-family: Tajawal;
-  src: url("/almahfuz-law/assets/fonts/tajawal-700-ar.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+FB50-FDFF, U+FE70-FEFF;
-}
-@font-face {
-  font-family: Tajawal;
-  src: url("/almahfuz-law/assets/fonts/tajawal-700-latin.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2122, U+2191, U+2193, U+2212;
-}
-@font-face {
-  font-family: "Cormorant Garamond";
-  src: url("/almahfuz-law/assets/fonts/cormorant-600-latin.woff2") format("woff2");
-  font-weight: 600;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F;
-}
-
 :root {
   --navy: var(--navy);
   --navy-900: var(--navy);
@@ -89,7 +53,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 strong { font-weight: 700; }
 
 html[lang="en"] h1,
-html[lang="en"] h2 { font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif; font-weight: 600; letter-spacing: -0.005em; }
+html[lang="en"] h2 { font-family: var(--font-ar); font-weight: 700; letter-spacing: 0; }
 
 .container { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: 24px; }
 
@@ -379,7 +343,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0.02em; font-size: 0.9rem; }
 .svc-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; min-height: 100%; }
 .svc-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); border-color: var(--gold-soft); }
 .svc-num {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: var(--font-ar);
   font-size: 1.35rem;
   font-weight: 600;
   color: var(--gold);
@@ -971,7 +935,7 @@ html.theme-red .toc-list a:hover { border-color: var(--red-soft); color: var(--r
 .stat { padding: 34px 26px; border-inline-start: 1px solid var(--line); }
 .stat:first-child { border-inline-start: 0; }
 .stat-ic { display: block; line-height: 0; color: var(--gold-600); margin-bottom: 10px; }
-.stat-num { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600;
+.stat-num { font-family: var(--font-ar); font-weight: 600;
   font-size: clamp(1.9rem, 3.4vw, 2.6rem); line-height: 1; color: var(--navy); }
 .stat-label { display: block; font-weight: 700; margin-top: 8px; color: var(--ink); font-size: 0.98rem; }
 .stat-sub { display: block; color: var(--ink-soft); font-size: 0.86rem; line-height: 1.7; margin-top: 4px; }
@@ -981,7 +945,7 @@ html.theme-red .toc-list a:hover { border-color: var(--red-soft); color: var(--r
 .step { position: relative; padding-top: 26px; border-top: 1px solid var(--line); }
 .step::before { counter-increment: step; content: "0" counter(step);
   position: absolute; top: -12px; inset-inline-start: 0; background: var(--muted);
-  padding-inline-end: 10px; font-family: "Cormorant Garamond", Georgia, serif;
+  padding-inline-end: 10px; font-family: var(--font-ar);
   font-weight: 600; color: var(--gold-600); font-size: 0.95rem; letter-spacing: 0.06em; }
 .step .ic { color: var(--navy); margin-bottom: 12px; }
 .step h3 { font-size: 1.04rem; margin-bottom: 0.35em; }
@@ -992,7 +956,7 @@ html.theme-red .toc-list a:hover { border-color: var(--red-soft); color: var(--r
 .quote-inner { display: grid; grid-template-columns: 4px 1fr; gap: clamp(24px, 4vw, 46px); align-items: start; }
 .quote-rule { background: var(--gold); height: 100%; min-height: 120px; }
 .quote-text { font-size: clamp(1.18rem, 2.3vw, 1.7rem); line-height: 1.6; margin: 0 0 18px; color: var(--white); font-weight: 700; }
-html[lang="en"] .quote-text { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; }
+html[lang="en"] .quote-text { font-family: var(--font-ar); font-weight: 600; }
 .quote-by { margin: 0; color: var(--gold-soft); font-size: 0.95rem; }
 .quote-block .eyebrow { color: var(--gold-soft); }
 .quote-block .eyebrow::before { background: var(--gold-soft); }
@@ -1492,18 +1456,8 @@ h1, h2, h3 { text-wrap: balance; }
     linear-gradient(110deg, var(--navy-900) 0%, var(--navy) 58%, var(--surface) 100%);
   border-top-color: var(--hair-gold);
 }
-.clients-strip { background-image: radial-gradient(100% 130% at 50% -40%, rgba(194, 161, 94, 0.14), rgba(194, 161, 94, 0) 60%), linear-gradient(160deg, var(--navy) 0%, var(--red) 58%, var(--navy) 100%); }
+.clients-strip { background-image: none; background: var(--navy); }
 
-/* ---------- hero: a single gold hairline frame, like a plate ---------- */
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 20px;
-  border: 1px solid rgba(194, 161, 94, 0.2);
-  pointer-events: none;
-  z-index: 2;
-}
-@media (max-width: 560px) { .hero::before { inset: 10px; border-color: rgba(194, 161, 94, 0.16); } }
 .hero-home .hero-bg { animation: heroIn 1.25s var(--ease-out) both; }
 @keyframes heroIn { from { transform: scale(1.035); opacity: 0.62; } to { transform: none; opacity: 1; } }
 
@@ -3063,21 +3017,12 @@ html[data-theme="dark"] main > section.section-navy { background-image: none; }
 html[data-theme="dark"] .footer-tagline { color: var(--gold); }
 
 /* ==========================================================================
-   v36 - IBM Plex Sans Arabic for Arabic, Inter for English, and the type scale
+   v36 - the type scale (one family, four weights)
    ========================================================================== */
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-400-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;}
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-500-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;}
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-700-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;}
-@font-face{font-family:'IBM Plex Sans Arabic';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/ibmplex-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/inter-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/almahfuz-law/assets/fonts/inter-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/inter-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 
 :root {
-  --font-ar: 'IBM Plex Sans Arabic', 'Inter', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
-  --font-en: 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  --font-ar: var(--font-ar), var(--font-ar), system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  --font-en: var(--font-ar), var(--font-ar), system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
   --h1: clamp(2.1rem, 1.6rem + 1.9vw, 3rem);      /* 34 -> 48 */
   --h2: clamp(1.55rem, 1.3rem + 1vw, 2.125rem);   /* 25 -> 34 */
   --h3: clamp(1.15rem, 1.05rem + 0.4vw, 1.375rem);/* 18 -> 22 */
@@ -3101,7 +3046,7 @@ h3, .card h3, .svc-card h3, .enc-card h3, .step h3, .lit-card h3 { font-size: va
 .hero-inner-page .lead { font-size: clamp(1.02rem, 0.9rem + 0.3vw, 1.15rem); }
 
 /* ==========================================================================
-   v37 - English runs on Inter, and gold is a line, not a frame
+   v37 - gold is a line, not a frame
    ========================================================================== */
 html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3,
 html[lang="en"] h4, html[lang="en"] .hero h1, html[lang="en"] .section-head h2,
@@ -3136,3 +3081,56 @@ html[dir="ltr"] .hero-home::after {
 .hero.hero-home .hero-bg { filter: grayscale(1) contrast(1.1) brightness(1.28); }
 .hero .btn-outline { color: var(--white); border-color: rgba(255, 255, 255, 0.55); }
 .hero .btn-outline:hover, .hero .btn-outline:focus-visible, .hero .btn-outline:active { color: var(--navy); }
+
+/* Tajawal only, Arabic and Latin, four weights */
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-400-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-500-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-700-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-800-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+
+:root {
+  --font-ar: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  --font-en: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  --font-display: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+}
+body, button, input, select, textarea,
+html[lang="en"] body, html[lang="en"] button, html[lang="en"] input,
+html[lang="en"] select, html[lang="en"] textarea,
+h1, h2, h3, h4, h5, h6, .brand, .btn,
+html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3, html[lang="en"] h4,
+html[lang="en"] .hero h1, html[lang="en"] .section-head h2, html[lang="en"] .brand, html[lang="en"] .btn,
+.hero h1, .section-head h2 { font-family: var(--font-ar); }
+
+/* ==========================================================================
+   v39 - the assistant is a popup again: corner card on desktop, sheet on mobile
+   ========================================================================== */
+.assistant-fab { text-decoration: none; }
+.assistant-panel {
+  position: fixed;
+  inset-inline-start: 24px;
+  inset-inline-end: auto;
+  bottom: 92px;
+  width: min(400px, calc(100vw - 32px));
+  max-height: min(72vh, 620px);
+  z-index: 140;
+  box-shadow: 0 26px 60px rgba(15, 25, 37, 0.4);
+}
+.assistant-panel[hidden] { display: none; }
+.assistant-inline .assistant-panel[hidden] { display: flex; }
+
+@media (max-width: 720px) {
+  .assistant-panel {
+    inset-inline: 0;
+    inset-block-end: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 86vh;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .assistant-panel .assistant-log { max-height: 58vh; }
+}

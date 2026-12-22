@@ -39,6 +39,17 @@
   }
 
 
+  /* --------------------------------------------------------------- assistant */
+  var fabBtn = document.getElementById("assistant-fab");
+  var tabAssistant = document.getElementById("tab-assistant");
+  if (tabAssistant && fabBtn) {
+    tabAssistant.addEventListener("click", function () {
+      fabBtn.click();
+      var pa = document.getElementById("assistant-panel");
+      tabAssistant.setAttribute("aria-expanded", pa && !pa.hidden ? "true" : "false");
+    });
+  }
+
   /* ------------------------------------------------------------ scroll reveal */
   var io = null;
   if ("IntersectionObserver" in window) {
