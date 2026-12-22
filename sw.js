@@ -2,9 +2,9 @@
 const CACHE = "almahfuz-v2";
 const CORE = [
   "/", "/en/", "/offline/", "/en/offline/",
-  "/assets/css/style.css", "/assets/js/main.js", "/assets/js/assistant.js",
-  "/assets/data/kb.json", "/assets/img/logo-light.png", "/assets/img/logo-dark.png",
-  "/assets/img/icon-192.png"
+  "/almahfuz-law/assets/css/style.css", "/almahfuz-law/assets/js/main.js", "/almahfuz-law/assets/js/assistant.js",
+  "/almahfuz-law/assets/data/kb.json", "/almahfuz-law/assets/img/logo-light.png", "/almahfuz-law/assets/img/logo-dark.png",
+  "/almahfuz-law/assets/img/icon-192.png"
 ];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

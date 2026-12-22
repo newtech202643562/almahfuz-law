@@ -279,7 +279,7 @@
     if (e.key === "Escape" && !panel.hidden) close();
   });
 
-  fetch("/assets/data/kb.json")
+  fetch("/almahfuz-law/assets/data/kb.json")
     .then(function (r) {
       return r.json();
     })

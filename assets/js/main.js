@@ -200,7 +200,7 @@
 
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/sw.js").catch(function () {
+      navigator.serviceWorker.register("/almahfuz-law/sw.js").catch(function () {
         /* offline support is a bonus; the site works without it */
       });
     });
