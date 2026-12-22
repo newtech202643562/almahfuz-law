@@ -245,7 +245,7 @@
       window.location.reload();
     });
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/almahfuz-law/sw.js").then(function (reg) {
+      navigator.serviceWorker.register("/sw.js").then(function (reg) {
         reg.update();
         setInterval(function () { reg.update(); }, 30 * 60 * 1000);
         document.addEventListener("visibilitychange", function () {
@@ -444,3 +444,12 @@
     else if (mq.addListener) mq.addListener(onChange);
   }
 })();
+
+/* the encyclopedia's "ask the assistant" button: no inline handler, so a CSP can land later */
+document.addEventListener("click", function (ev) {
+  var btn = ev.target.closest ? ev.target.closest(".js-ask") : null;
+  if (!btn) return;
+  ev.preventDefault();
+  var fab = document.getElementById("assistant-fab");
+  if (fab) fab.click();
+});

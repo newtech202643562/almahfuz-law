@@ -302,7 +302,7 @@
     });
   }
 
-  fetch("/almahfuz-law/assets/data/kb.json")
+  fetch("/assets/data/kb.json")
     .then(function (r) {
       return r.json();
     })

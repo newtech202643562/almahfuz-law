@@ -3080,14 +3080,14 @@ html[dir="ltr"] .hero-home::after {
 .hero .btn-outline:hover, .hero .btn-outline:focus-visible, .hero .btn-outline:active { color: var(--navy); }
 
 /* Tajawal only, Arabic and Latin, four weights */
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-400-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-500-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-700-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-800-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
-@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/almahfuz-law/assets/fonts/tajawal-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/tajawal-400-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:400;font-display:swap;src:url('/assets/fonts/tajawal-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/tajawal-500-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:500;font-display:swap;src:url('/assets/fonts/tajawal-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/tajawal-700-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:700;font-display:swap;src:url('/assets/fonts/tajawal-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/assets/fonts/tajawal-800-arabic.woff2') format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFF;}
+@font-face{font-family:'Tajawal';font-style:normal;font-weight:800;font-display:swap;src:url('/assets/fonts/tajawal-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 
 :root {
   --font-ar: 'Tajawal', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
@@ -4040,3 +4040,51 @@ main > .cta-band { padding-block: 64px; }
 @media (max-width: 400px) {
   .site-header .container { padding-inline: 20px; }
 }
+
+/* ==========================================================================
+   v40 — one light ground, the founder row the right way round, legal pages
+   ========================================================================== */
+/* every light section sits on the same off-white; the cards stay white */
+html[data-theme="light"] main > section.section,
+html[data-theme="light"] main > section.founder-band,
+html[data-theme="light"] main > section.section.doctor { background: var(--off-white); }
+
+/* founder: the portrait is the first column, so in RTL it sits on the right */
+@media (min-width: 861px) {
+  main .founder-grid {
+    grid-template-columns: 380px minmax(0, 1fr);
+    align-items: start;
+  }
+  main .founder-grid > .founder-photo { margin-block-start: 8px; }
+  main .founder-grid > .founder-cv { padding-top: 0; margin-top: 0; }
+}
+.founder-cv .cv-title { font-size: 1.3rem; margin-bottom: 24px; }
+
+/* the specialisation chips: whole rows, the odd one out takes the row */
+@media (min-width: 861px) {
+  .tag-list.toc-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tag-list.toc-list > li { display: flex; }
+  .tag-list.toc-list > li > a { width: 100%; text-align: center; }
+  .tag-list.toc-list > li:last-child:nth-child(4n + 1) { grid-column: 1 / -1; }
+}
+
+/* the footer's legal row and its separators */
+.footer-legal { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.footer-legal a { color: rgba(255, 255, 255, 0.86); text-decoration: none; }
+.footer-legal a:hover, .footer-legal a:focus-visible { color: var(--gold-soft); text-decoration: underline; }
+.footer-dot { color: rgba(255, 255, 255, 0.78); }
+
+/* the two legal pages */
+.legal-wrap { max-width: 78ch; }
+.legal-page h1 { margin-bottom: 16px; }
+.legal-block { margin-top: 32px; }
+.legal-block h2 { font-size: 1.15rem; margin-bottom: 8px; }
+.legal-block p { margin: 0; }
+
+/* small spacing helpers that used to be inline styles */
+.note-spaced { margin-top: 24px; }
+.offline-logo { margin: 0 auto 24px; display: block; }
