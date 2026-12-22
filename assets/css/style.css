@@ -3545,3 +3545,39 @@ main > section.quote-block .eyebrow::before { background: var(--gold-soft); }
 
 /* the hero photo is clipped at the section edge, never at the page edge */
 .hero, main > section.hero { overflow: clip; }
+
+/* ==========================================================================
+   v30 — the CTA is one block: headline, lead, then the actions under it
+   ========================================================================== */
+.cta-band { padding-block: clamp(34px, 4vw, 52px); }
+.cta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 24px;
+  align-items: start;
+}
+.cta-inner h2 { margin-bottom: 0.3em; }
+.cta-inner p { max-width: 62ch; }
+.cta-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 0; }
+@media (max-width: 860px) {
+  .cta-actions { width: 100%; }
+  .cta-actions .btn { flex: 1 1 100%; }
+}
+
+/* the footer row uses the whole container, brand on one edge, columns spread */
+@media (min-width: 861px) {
+  .footer-top { grid-template-columns: minmax(0, 1fr) auto; justify-content: space-between; }
+  .footer-contact-list { justify-items: end; }
+  .footer-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(24px, 4vw, 64px); justify-content: stretch; }
+}
+
+/* an outline button on navy needs a visible edge */
+.cta-band .btn-ghost, .cta-band .btn-outline,
+.section-navy .btn-outline, .quote-block .btn-outline { border-color: rgba(255, 255, 255, 0.55); color: var(--white); }
+.cta-band .btn-ghost:hover, .section-navy .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+/* the CTA band is as tall as its content */
+.cta-band { padding-block: clamp(30px, 3.2vw, 42px); }
+.cta-inner { gap: 18px; }
+.footer-list a { white-space: nowrap; }
