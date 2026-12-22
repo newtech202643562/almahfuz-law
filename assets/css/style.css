@@ -4125,3 +4125,13 @@ html[data-theme="light"] main > section.section.doctor { background: var(--off-w
   .footer-acc > summary { min-height: 44px; display: flex; align-items: center; justify-content: space-between; }
   .footer-contact-list li { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 }
+
+/* the card's top edge: a hairline in the page's own grey, never gold, in any theme */
+.enc-card,
+html.theme-red .enc-card,
+html[data-theme="dark"] .enc-card,
+html[data-theme="light"] .enc-card { border-top-color: var(--hair-2); border-top-width: 1px; }
+html[data-theme="dark"] .enc-card { border-top-color: rgba(255, 255, 255, 0.16); }
+html.theme-red .cv-timeline { border-inline-start-color: rgba(15, 25, 37, 0.16); }
+html.theme-red .cv-timeline li::before { background: var(--slate); }
+html.theme-red .doctor-quote { border-inline-start-color: rgba(15, 25, 37, 0.16); }
