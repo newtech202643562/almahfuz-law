@@ -3025,3 +3025,12 @@ html[data-theme="dark"] main > section.section.doctor { background: var(--surfac
 main > section.quote-block { background: var(--navy); }
 main > section.quote-block .doctor-quote p,
 main > section.quote-block .doctor-quote cite { color: var(--white); }
+
+/* ==========================================================================
+   v34 - 44px targets
+   ========================================================================== */
+.primary-nav a { padding-block: 9px; }
+.lang-switch, .theme-toggle, .nav-toggle { min-width: 44px; min-height: 44px; }
+.theme-toggle, .nav-toggle { width: 44px; height: 44px; }
+.demo-link { padding-block: 8px; display: inline-block; }
+.footer-list a, .contact-list a { display: inline-block; padding-block: 6px; }

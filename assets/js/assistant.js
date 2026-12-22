@@ -317,5 +317,10 @@
         fab.disabled = true;
         fab.title = lang === "en" ? "Assistant unavailable" : "المساعد غير متاح";
       }
+      if (log && !log.childElementCount) {
+        bubble("bot", lang === "en"
+          ? "The assistant could not load its knowledge base right now. Please reload the page, or contact the office directly on the numbers in the footer."
+          : "المساعد مش قادر يحمّل قاعدة المعلومات دلوقتي. جرّب تحديث الصفحة، أو تواصل مع المكتب مباشرة على الأرقام اللي في الفوتر.");
+      }
     });
 })();
