@@ -3505,3 +3505,18 @@ main > section.section-navy .muted-note { color: rgba(255, 255, 255, 0.82); }
   .footer-list li { margin-bottom: 0; }
   .footer-contact-list a { min-height: 34px; display: inline-flex; align-items: center; }
 }
+
+/* tab bar: opaque ground, readable labels in both themes */
+.tabbar, html[data-theme="light"] .tabbar, html[data-theme="dark"] .tabbar {
+  background: var(--navy);
+  background-image: none;
+}
+.tab, .tab span, .tab svg, .tab .tab-label { color: rgba(255, 255, 255, 0.92); }
+.tab[aria-current="page"], .tab[aria-current="page"] span, .tab.is-active, .tab.is-active span { color: var(--gold); }
+
+/* the message band's small label is gold on navy, in both themes */
+main > section.quote-block .eyebrow,
+main > section.quote-block .quote-inner .eyebrow,
+html[data-theme="dark"] main > section.quote-block .eyebrow,
+html[data-theme="light"] main > section.quote-block .eyebrow { color: var(--gold-soft); }
+main > section.quote-block .eyebrow::before { background: var(--gold-soft); }
