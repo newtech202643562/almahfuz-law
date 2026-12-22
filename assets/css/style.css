@@ -3695,3 +3695,12 @@ main > section.hero .hero-bg { transform: none; width: 100%; height: 100%; }
 body:has(.install-chip.is-visible) {
   padding-bottom: calc(74px + 76px + env(safe-area-inset-bottom, 0px));
 }
+
+/* the CTA actions sit on the same centre line as the headline */
+@media (min-width: 861px) {
+  .cta-actions { justify-self: center; }
+}
+
+/* the portrait band clips its own decoration, never the page */
+main > section.founder-band, main > section.section.doctor { overflow: clip; }
+.founder-grid, .doctor-grid { max-width: 100%; }
