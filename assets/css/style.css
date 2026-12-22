@@ -3581,3 +3581,66 @@ main > section.quote-block .eyebrow::before { background: var(--gold-soft); }
 .cta-band { padding-block: clamp(30px, 3.2vw, 42px); }
 .cta-inner { gap: 18px; }
 .footer-list a { white-space: nowrap; }
+
+/* ==========================================================================
+   v31 — one footer grid of four columns across the whole container
+   ========================================================================== */
+@media (min-width: 861px) {
+  .footer-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(24px, 3.4vw, 56px);
+    align-items: start;
+    padding-block: clamp(18px, 2.2vw, 28px);
+    border-bottom: 1px solid rgba(194, 161, 94, 0.22);
+  }
+  .footer-grid-4 .footer-brand img { margin-bottom: 9px; }
+  .footer-grid-4 .footer-contact-list { margin-top: 12px; justify-items: start; }
+  .footer-grid-4 .footer-contact-list li { font-size: 13px; }
+  .footer-grid-4 .footer-place h3 { margin-bottom: 4px; }
+}
+@media (max-width: 860px) {
+  .footer-grid-4 { display: block; padding-block: 0; border-bottom: 0; }
+  .footer-grid-4 .footer-contact-list { justify-items: center; margin-top: 8px; }
+}
+
+/* the CTA block sits in a measured column, centred in the band */
+.cta-inner { max-width: 900px; margin-inline: auto; }
+
+/* small labels on the navy bands: gold, not the muted slate used on white */
+html[data-theme] main > section.quote-block .eyebrow,
+html[data-theme] main > section.section-navy .eyebrow,
+html[data-theme] main > section.cta-band .eyebrow,
+html[data-theme] main > section.quote-block .eyebrow::before,
+html[data-theme] main > section.section-navy .eyebrow::before { color: var(--gold); background: none; }
+html[data-theme] main > section.quote-block .eyebrow::before,
+html[data-theme] main > section.section-navy .eyebrow::before { background: var(--gold); }
+html[data-theme] .hero .eyebrow { color: var(--gold); }
+
+/* the label on a navy band is gold; one scoped override, the only !important in the file */
+html[data-theme] main > section.quote-block .eyebrow,
+html[data-theme] main > section.section-navy .eyebrow,
+html[data-theme] main > section.cta-band .eyebrow,
+html[data-theme] .hero .eyebrow { color: var(--gold) !important; }
+
+/* tab bar labels on the navy bar: 0.9 white, active item gold */
+html[data-theme] .tabbar .tab,
+html[data-theme] .tabbar .tab span,
+html[data-theme] .tabbar .tab svg { color: rgba(255, 255, 255, 0.9); }
+html[data-theme] .tabbar .tab[aria-current="page"],
+html[data-theme] .tabbar .tab[aria-current="page"] span,
+html[data-theme] .tabbar .tab.is-active,
+html[data-theme] .tabbar .tab.is-active span { color: var(--gold); }
+
+/* ==========================================================================
+   v32 — one vertical rhythm: 64px of air per section on desktop, 48 on phones
+   ========================================================================== */
+main > section:not(.hero),
+main > .section:not(.hero) { padding-block: 64px; }
+@media (max-width: 860px) {
+  main > section:not(.hero),
+  main > .section:not(.hero) { padding-block: 48px; }
+}
+/* cards and pillars are as tall as their content, never taller */
+.pillar, .card, .svc-card, .step, .enc-card, .partner-card { min-height: 0; }
+main > section > * { margin-block: 0; }
