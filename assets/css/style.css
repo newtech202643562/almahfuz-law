@@ -807,7 +807,7 @@ a.card:hover {
   max-width: 400px;
   overflow: hidden;
   border-radius: var(--radius);
-  background: var(--paper);
+  background: transparent;
   aspect-ratio: 4 / 5;
 }
 .doctor-photo img {
@@ -1720,8 +1720,54 @@ html[data-theme="dark"] .toc { background: var(--surface); }
   .section { padding-block: 16px; }
 }
 
-/* the portrait sits on the page's own ground, not on a faint panel */
-.doctor-photo,
-.founder-photo,
-.split-media,
-.lit-card { background: transparent; }
+/* ============================================================================
+   media / brand-assets page, and no floating assistant button
+   ========================================================================== */
+.assistant-fab { display: none !important; }
+
+.brand-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-3);
+  margin: var(--s-3) 0 var(--s-2);
+}
+.brand-card {
+  margin: 0;
+  padding: var(--s-3);
+  border: 1px solid rgba(15, 25, 37, 0.14);
+  border-radius: var(--radius);
+  background: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+html[data-theme="dark"] .brand-card { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.16); }
+.brand-card img { max-width: 100%; height: auto; display: block; background: transparent; }
+.brand-card figcaption { display: flex; flex-direction: column; gap: var(--s-1); font-size: 14px; }
+.brand-card small { opacity: 0.7; }
+.sw-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--s-2) 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--s-2);
+}
+.sw-list li { display: flex; align-items: center; gap: var(--s-2); }
+.sw {
+  width: 28px; height: 28px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(15, 25, 37, 0.16);
+  display: inline-block;
+  flex: none;
+}
+
+/* a white lockup needs a dark card: the background is part of showing the asset */
+.brand-card.on-dark {
+  background: var(--navy);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+html[data-theme="dark"] .brand-card.on-dark { background: #0B1420; }
+.brand-card.on-dark figcaption,
+.brand-card.on-dark small { color: rgba(255, 255, 255, 0.86); }
+.brand-card.on-dark .text-link { color: var(--gold-soft); }
